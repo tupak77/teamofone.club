@@ -399,6 +399,17 @@
     }
   }
 
+  /* ---------- hero card: cycle through the jobs the team is doing ---------- */
+  var hcRows = $$('.hc-r');
+  if (hcRows.length && !reduce) {
+    var hcI = 0;
+    setInterval(function () {
+      hcRows[hcI].classList.remove('on');
+      hcI = (hcI + 1) % hcRows.length;
+      hcRows[hcI].classList.add('on');
+    }, 1800);
+  }
+
   /* ---------- analytics on CTAs ---------- */
   $$('[data-track]').forEach(function (a) {
     a.addEventListener('click', function () { track('cta_click', { where: a.getAttribute('data-track') }); });
