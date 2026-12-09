@@ -15,7 +15,7 @@
 
   var PRICES = {
     monthly: { member: 49, plus: 99, memberNote: 'Billed monthly · cancel anytime', plusNote: 'Billed monthly · cancel anytime' },
-    yearly:  { member: 39, plus: 79, memberNote: 'Billed €470 a year · 2 months free', plusNote: 'Billed €950 a year · 2 months free' }
+    yearly:  { member: 39, plus: 79, memberNote: 'Billed $470 a year · 2 months free', plusNote: 'Billed $950 a year · 2 months free' }
   };
 
   var SERVICES = [
@@ -209,7 +209,7 @@
       var on = sel.indexOf(s.id) >= 0;
       return '<button type="button" class="svc' + (on ? ' on' : '') + '" aria-pressed="' + on + '" data-id="' + s.id + '">' +
         '<span class="cb" aria-hidden="true"></span><span class="cx"><b>' + s.name + '</b><span>' + s.sys + '</span></span>' +
-        '<span class="cp2">€' + fmt(s.cost) + '/mo</span></button>';
+        '<span class="cp2">$' + fmt(s.cost) + '/mo</span></button>';
     }).join('');
     var counted = false;
     var update = function () {
