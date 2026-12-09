@@ -300,16 +300,92 @@
     modal.addEventListener('click', function (e) { if (e.target === modal || e.target.closest('[data-close]')) closeModal(); });
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !modal.hidden) closeModal(); });
   }
+  /* ---------- in-page checkout (Whop Elements), with a hosted-checkout fallback ---------- */
+  var WHOP_PLAN = 'plan_dOhdkjz7z3sBC';
+  var WHOP_SCRIPT = 'https://cdn.whop.com/elements/amber/elements.js';
+  var co = $('[data-co]'), coBox = co && $('.co-box', co), coLoad = co && $('[data-co-load]', co), coFb = co && $('[data-co-fb]', co);
+  var coState = 'idle', coTimer = null, coLastFocus = null;
+  var coFallback = function (why) {
+    if (!co || coState === 'ready') return;
+    coState = 'failed';
+    if (coLoad) coLoad.hidden = true;
+    if (coFb) coFb.hidden = false;
+    track('checkout_embed_fallback', { why: why || 'timeout' });
+  };
+  var coAttribution = function () {
+    var q = new URLSearchParams(location.search), a = { source: 'teamofone.club' };
+    [['utm_source', 'utmSource'], ['utm_medium', 'utmMedium'], ['utm_campaign', 'utmCampaign'], ['utm_term', 'utmTerm'], ['utm_content', 'utmContent']].forEach(function (k) {
+      if (q.get(k[0])) a[k[1]] = q.get(k[0]);
+    });
+    return a;
+  };
+  var coMount = function () {
+    try {
+      var whop = window.WhopElements({ locale: 'en', appearance: { theme: { appearance: 'light', accentColor: 'orange' }, variables: { '--radius': '12px' } } });
+      var checkout = whop.checkout.create({
+        plan: WHOP_PLAN,
+        returnUrl: location.origin + location.pathname + '?checkout=return',
+        attribution: coAttribution(),
+        onLoadingChange: function (loading) {
+          if (!loading && coState !== 'failed') { coState = 'ready'; clearTimeout(coTimer); if (coLoad) coLoad.hidden = true; }
+        },
+        onComplete: function (p) { track('purchase', { result: p && p.result }); }
+      });
+      checkout.create('checkout').mount('#whop-checkout');
+    } catch (err) { coFallback('error'); }
+  };
+  var coLoadScript = function () {
+    coState = 'loading';
+    coTimer = setTimeout(function () { coFallback('timeout'); }, 12000);
+    var s = document.createElement('script');
+    s.src = WHOP_SCRIPT; s.async = true; s.setAttribute('data-whop-elements', '');
+    s.onload = function () { if (typeof window.WhopElements === 'function') coMount(); else coFallback('no-sdk'); };
+    s.onerror = function () { coFallback('script'); };
+    document.head.appendChild(s);
+  };
+  var coOpen = function () {
+    if (!co) return false;
+    coLastFocus = document.activeElement;
+    co.hidden = false;
+    document.documentElement.classList.add('co-lock');
+    requestAnimationFrame(function () { co.classList.add('open'); });
+    if (coState === 'idle') coLoadScript();
+    var x = $('[data-co-close]', co); if (x) x.focus();
+    return true;
+  };
+  var coClose = function () {
+    if (!co) return;
+    co.classList.remove('open');
+    document.documentElement.classList.remove('co-lock');
+    setTimeout(function () { co.hidden = true; }, 300);
+    if (coLastFocus && coLastFocus.focus) coLastFocus.focus();
+  };
+  if (co) {
+    co.addEventListener('click', function (e) { if (e.target === co || e.target.closest('[data-co-close]')) coClose(); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !co.hidden) coClose(); });
+  }
   $$('[data-checkout]').forEach(function (a) {
+    var plan = a.getAttribute('data-checkout');
+    var url = CHECKOUT[plan] && CHECKOUT[plan][billing];
+    if (url) a.href = url; // no-JS and middle-click still reach the hosted checkout
     a.addEventListener('click', function (e) {
-      var plan = a.getAttribute('data-checkout');
-      var url = CHECKOUT[plan] && CHECKOUT[plan][billing];
-      track('checkout_click', { plan: plan, billing: billing });
-      if (url) { a.href = url; return; }
-      e.preventDefault();
-      openModal(plan);
+      track('checkout_click', { plan: plan, where: a.getAttribute('data-track') || '' });
+      if (e.metaKey || e.ctrlKey || e.shiftKey || e.button === 1) return; // new tab: let the link work
+      if (coOpen()) { e.preventDefault(); return; }
+      if (!url) { e.preventDefault(); openModal(plan); }
     });
   });
+  /* back from an off-site payment step (3DS / bank): show the outcome */
+  (function () {
+    var q = new URLSearchParams(location.search);
+    if (q.get('checkout') !== 'return') return;
+    var ok = q.get('status') === 'succeeded', box = $('[data-co-done]');
+    history.replaceState(null, '', location.pathname + location.hash);
+    if (ok && box) { box.hidden = false; requestAnimationFrame(function () { box.classList.add('open'); }); track('purchase_return', { status: 'succeeded' }); }
+    else if (!ok) { track('purchase_return', { status: q.get('status') || 'unknown' }); coOpen(); }
+  })();
+  var done = $('[data-co-done]');
+  if (done) done.addEventListener('click', function (e) { if (e.target === done || e.target.closest('[data-co-close]')) { done.classList.remove('open'); setTimeout(function () { done.hidden = true; }, 300); } });
 
   /* ---------- honest urgency: countdown to the Monday system drop ---------- */
   var drop = $('[data-drop]');
