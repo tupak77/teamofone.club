@@ -48,6 +48,28 @@
       "source": "/tos",
       "destination": "/terms",
       "permanent": false
+    },
+    {
+      "source": "/v2",
+      "has": [
+        {
+          "type": "host",
+          "value": "(www\\.)?teamofone\\.club"
+        }
+      ],
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/v2",
+      "has": [
+        {
+          "type": "host",
+          "value": "teamofone\\.vercel\\.app"
+        }
+      ],
+      "destination": "/",
+      "permanent": false
     }
   ]
 }
