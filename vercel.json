@@ -51,21 +51,15 @@
     },
     {
       "source": "/v2",
-      "has": [
-        {
-          "type": "host",
-          "value": "(www\\.)?teamofone\\.club"
-        }
-      ],
       "destination": "/",
       "permanent": false
     },
     {
-      "source": "/v2",
+      "source": "/v1",
       "has": [
         {
           "type": "host",
-          "value": "teamofone\\.vercel\\.app"
+          "value": "(www\\.)?teamofone\\.club"
         }
       ],
       "destination": "/",

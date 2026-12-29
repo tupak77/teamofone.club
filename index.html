@@ -2,215 +2,544 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Team of One · Your own AI team, inside Claude</title>
-<meta name="description" content="15+ AI employees that post your content, run your ads and answer your leads. No code. $29.99/month with a 14-day money-back guarantee.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Team of One · Hire your AI team</title>
+<meta name="description" content="15+ AI employees that post your content, run your ads and answer your leads. $29.99 a month with a 14-day money-back guarantee.">
 <link rel="canonical" href="https://teamofone.club/">
-<meta name="theme-color" content="#ffffff">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://teamofone.club/">
-<meta property="og:title" content="Team of One · Your own AI team, inside Claude">
-<meta property="og:description" content="15+ AI employees that post your content, run your ads and answer your leads. No code. $29.99/month with a 14-day money-back guarantee.">
-<meta property="og:image" content="https://teamofone.club/og.png?v=2">
+<meta property="og:title" content="Team of One · Hire your AI team">
+<meta property="og:description" content="15+ AI employees that post your content, run your ads and answer your leads. $29.99 a month with a 14-day money-back guarantee.">
+<meta property="og:image" content="https://teamofone.club/og.png?v=3">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Team of One · Your own AI team, inside Claude">
-<meta name="twitter:description" content="15+ AI employees that post your content, run your ads and answer your leads. No code. $29.99/month with a 14-day money-back guarantee.">
-<meta name="twitter:image" content="https://teamofone.club/og.png?v=2">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="preload" href="/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/site.css?v=22">
-<script>document.documentElement.classList.add('js')</script>
+<meta name="twitter:image" content="https://teamofone.club/og.png?v=3">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do I need coding experience?", "acceptedAnswer": {"@type": "Answer", "text": "No. Every step is click by click, on video. If you can send an email, you can set up your team."}}, {"@type": "Question", "name": "What exactly do I get?", "acceptedAnswer": {"@type": "Answer", "text": "15+ AI employees, your Second Brain, every course, new agents as they come out, the community and live calls."}}, {"@type": "Question", "name": "Do I need a Claude subscription?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, you need a Claude account. Some workflows need a paid Claude plan. We show you which one in the Start Here course."}}, {"@type": "Question", "name": "Is this just a collection of prompts?", "acceptedAnswer": {"@type": "Answer", "text": "No. Each employee has one job, reads your business first and does the work every day."}}, {"@type": "Question", "name": "Will it sound like me?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Every employee reads your offer, your voice and your clients before it writes a word."}}, {"@type": "Question", "name": "Is $29.99 a monthly payment?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. $29.99 a month, about $1 a day. Cancel anytime."}}, {"@type": "Question", "name": "Is there a money-back guarantee?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. 14 days to try it. Not for you? Full refund, no questions asked."}}, {"@type": "Question", "name": "Is my data safe?", "acceptedAnswer": {"@type": "Answer", "text": "Everything runs in your own Claude account. We never see your files or your customers."}}]}</script>
-<script defer src="/app.js?v=22"></script>
-<script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+<meta name="theme-color" content="#ff5b1f">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)}</script>
 <script defer src="/_vercel/insights/script.js"></script>
+<style>
+@font-face{font-family:"Space Grotesk";font-style:normal;font-weight:300 700;font-display:swap;src:url(/fonts/grotesk.woff2) format("woff2")}
+@font-face{font-family:"DM Sans";font-style:normal;font-weight:100 1000;font-display:swap;src:url(/fonts/dm-sans.woff2) format("woff2")}
+@font-face{font-family:"Instrument Serif";font-style:italic;font-weight:400;font-display:swap;src:url(/fonts/serif-italic.woff2) format("woff2")}
+:root{color-scheme:light;--ink:#0d0d0b;--paper:#f2efe6;--or:#ff5b1f;--sand:#d9d4c5;--ease:cubic-bezier(.2,.8,.2,1)}
+*{box-sizing:border-box;min-width:0}
+html{background:var(--ink)}
+body{margin:0;background:var(--ink);color:var(--ink);font:17px/1.5 "DM Sans",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+button,input{font:inherit;color:inherit}
+h1,h2,h3,.sg{font-family:"Space Grotesk",sans-serif;font-weight:700;margin:0}
+p{margin:0;text-wrap:pretty}
+:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+
+/* stacked panels */
+.panel{position:sticky;top:0;min-height:100vh;min-height:100svh;border-radius:36px 36px 0 0;overflow:hidden;display:flex;align-items:center;padding:72px max(5vw,20px) 116px}
+.panel:first-child{border-radius:0}
+.ink{background:var(--ink);color:var(--paper)}.pap{background:var(--paper)}.ora{background:var(--or)}
+.ink.panel{box-shadow:inset 0 1px 0 rgba(242,239,230,.22)}
+.wrap{width:100%;max-width:1160px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,6vw,96px);align-items:center}
+h2{font-size:clamp(42px,6vw,82px);letter-spacing:-.055em;line-height:.94;text-wrap:balance}
+.txt p{margin-top:20px;max-width:30em;font-size:clamp(17px,1.5vw,20px)}
+.say{font-family:"Instrument Serif",serif;font-style:italic;font-size:clamp(27px,3vw,38px)!important;line-height:1.12}
+.rise>*{opacity:0;transform:translateY(34px);transition:opacity .7s var(--ease),transform .9s var(--ease)}
+.on .rise>*{opacity:1;transform:none}
+.rise>:nth-child(2){transition-delay:.1s}.rise>:nth-child(3){transition-delay:.2s}.rise>:nth-child(4){transition-delay:.3s}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:58px;padding:0 28px;border-radius:99px;border:0;background:var(--ink);color:var(--paper);font:600 17px "Space Grotesk",sans-serif;letter-spacing:-.01em;text-decoration:none;cursor:pointer;transition:transform .25s var(--ease),background .2s}
+.btn:hover{transform:translateY(-3px)}.btn:active{transform:scale(.96)}
+.btn.o{background:var(--or);color:var(--ink)}
+.btn.g{background:none;box-shadow:inset 0 0 0 1.5px currentColor;color:inherit}
+
+/* cover */
+.cover{align-items:flex-end;padding-bottom:clamp(28px,5vh,56px)}
+.logo{position:absolute;z-index:4;top:24px;left:max(5vw,20px);font:700 21px "Space Grotesk",sans-serif;letter-spacing:-.04em;color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:8px}
+.logo::before{content:"";width:11px;height:11px;border-radius:50%;background:var(--ink)}
+.cover .in{width:100%;max-width:1240px;margin:0 auto;position:relative;z-index:1;pointer-events:none}
+.cover .in a{pointer-events:auto}
+h1{font-size:clamp(34px,10.6vw,84px);letter-spacing:-.06em;line-height:.95;white-space:nowrap}
+.l{display:block;overflow:hidden;padding:.04em 0 .16em;margin-bottom:-.12em}
+.l>span{display:inline-block;position:relative;animation:lift 1s var(--ease) .15s both}
+.l+.l>span{animation-delay:.28s}
+@keyframes lift{from{transform:translateY(115%)}}
+.strike::after{content:"";position:absolute;left:-1%;top:55%;height:.1em;width:102%;background:var(--paper);transform:rotate(-2deg) scaleX(0);transform-origin:left;animation:cut .6s cubic-bezier(.7,0,.2,1) 1.15s forwards}
+@keyframes cut{to{transform:rotate(-2deg) scaleX(1)}}
+.sub{display:flex;flex-wrap:wrap;gap:18px 32px;align-items:center;margin-top:20px}
+.sub p{font-size:clamp(18px,1.7vw,22px);font-weight:500;line-height:1.3;max-width:17em}
+#strap{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:2}
+#hang{position:absolute;left:0;top:0;z-index:3;touch-action:pan-y;cursor:grab;will-change:transform;user-select:none;-webkit-user-select:none}
+#hang:active{cursor:grabbing}
+
+/* badge */
+.badge{--w:220px;width:var(--w);background:var(--paper);color:var(--ink);border-radius:calc(var(--w)*.09);padding:calc(var(--w)*.065);box-shadow:0 2px 0 #fff inset,0 calc(var(--w)*.12) calc(var(--w)*.28) rgba(13,13,11,.32);position:relative;font-size:calc(var(--w)*.058);line-height:1.25}
+.slot{width:24%;height:calc(var(--w)*.045);border-radius:9px;background:var(--ink);margin:0 auto calc(var(--w)*.055)}
+.face{aspect-ratio:1/.94;border-radius:calc(var(--w)*.055);overflow:hidden;background:var(--or)}
+.face svg,.mug svg{display:block;width:100%;height:100%}
+.bn{font:700 calc(var(--w)*.128)/.95 "Space Grotesk",sans-serif;letter-spacing:-.05em;margin:calc(var(--w)*.06) 0 calc(var(--w)*.04);overflow-wrap:anywhere;min-height:1.9em;display:flex;align-items:flex-end}
+.bm{display:flex;justify-content:space-between;align-items:flex-end;gap:8px}
+.bar{width:36%;height:calc(var(--w)*.11);background:repeating-linear-gradient(90deg,var(--ink) 0 2px,transparent 2px 4px,var(--ink) 4px 5px,transparent 5px 9px)}
+.stamp{position:absolute;left:8%;top:36%;font:700 calc(var(--w)*.2)/1 "Space Grotesk",sans-serif;letter-spacing:-.04em;color:var(--ink);background:var(--paper);border:calc(var(--w)*.022) solid var(--ink);border-radius:calc(var(--w)*.05);padding:.14em .3em .18em;transform:rotate(-13deg) scale(2.4);opacity:0;pointer-events:none}
+.hired .stamp{opacity:1;transform:rotate(-13deg);transition:transform .32s cubic-bezier(.5,0,.9,.6),opacity .1s}
+.hired .badge{animation:thud .45s .3s var(--ease)}
+@keyframes thud{25%{transform:translateY(9px) rotate(1.6deg)}60%{transform:translateY(-3px) rotate(-.6deg)}}
+.pu{transition:transform .16s ease-out}
+.eye{animation:blink 5.2s infinite;transform-box:fill-box;transform-origin:center}
+@keyframes blink{0%,95%,100%{transform:none}97.5%{transform:scaleY(.06)}}
+
+/* 2 builder */
+.desk{display:grid;place-items:center}
+.desk .badge{--w:min(300px,28vw)}
+#q{outline:0}
+.dots{display:flex;gap:6px;margin-bottom:22px}
+.dots i{height:6px;flex:1;max-width:64px;border-radius:9px;background:rgba(13,13,11,.14);overflow:hidden}
+.dots i::after{content:"";display:block;height:100%;background:var(--or);transform:scaleX(0);transform-origin:left;transition:transform .5s var(--ease)}
+.dots i.d::after{transform:none}
+.q{animation:slide .5s var(--ease)}
+@keyframes slide{from{opacity:0;transform:translateX(36px)}}
+.q h3{font-size:clamp(28px,3.4vw,44px);letter-spacing:-.05em;line-height:1}
+.q>p{margin:10px 0 20px;color:#55524a}
+.hire{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.mug{border:0;background:none;padding:0;cursor:pointer;text-align:left;font:600 15px/1.15 "Space Grotesk",sans-serif}
+.mug svg{border-radius:18px;margin-bottom:8px;transition:transform .35s var(--ease),box-shadow .2s;height:auto;aspect-ratio:1}
+.mug:hover svg{transform:translateY(-5px) rotate(-2deg)}
+.mug[aria-pressed=true] svg{box-shadow:0 0 0 3px var(--paper),0 0 0 7px var(--ink)}
+.opts{display:grid;gap:8px}
+.opt{display:flex;align-items:center;gap:14px;width:100%;min-height:54px;padding:12px 16px;border:0;border-radius:16px;background:#fff;text-align:left;cursor:pointer;line-height:1.3;transition:background .2s,color .2s,transform .2s var(--ease)}
+.opt:active{transform:scale(.98)}
+.opt::before{content:"";flex:none;width:24px;height:24px;border-radius:50%;box-shadow:inset 0 0 0 2px rgba(13,13,11,.28)}
+.opt[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.opt[aria-pressed=true]::before{box-shadow:none;background:var(--or) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230d0d0b' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m7 12.5 3.4 3.4L17 9'/%3E%3C/svg%3E")}
+.own{width:100%;min-height:54px;margin-top:10px;padding:0 16px;border-radius:16px;border:1.5px dashed rgba(13,13,11,.4);background:none;font-size:16px}
+.own::placeholder{color:#68645a}
+.go{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}
+.err{color:#a32112;font-weight:500;min-height:1.5em;margin:8px 0 -8px!important}
+pre{margin:18px 0 0;background:var(--ink);color:var(--paper);border-radius:20px;padding:20px;white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.55 ui-monospace,SFMono-Regular,Menlo,monospace}
+pre b{color:#ff8a5c;font-weight:400}
+
+
+/* cover extras */
+del{text-decoration:none}
+h1{font-size:clamp(28px,11.7vw,84px)}.strike::after{top:58%}
+.sub p b{font-weight:700}
+.sub small{display:block;font-size:15px;font-weight:500;margin-top:6px}
+.flip{transition:transform .28s ease-in}.flip.half{transform:perspective(900px) rotateY(90deg)}
+.bn{hyphens:none}
+
+/* 1 the pile */
+.pile svg{display:block;width:100%;max-width:470px;height:auto;margin:auto;overflow:visible}
+.pile .t{transform:translateY(-760px);transition:transform .75s cubic-bezier(.5,0,.75,.5)}
+.on .pile .t{transform:none}
+.tower{transform-box:fill-box;transform-origin:50% 100%;animation:wob 3.4s ease-in-out 2.4s infinite alternate}
+@keyframes wob{from{transform:rotate(-1.4deg)}to{transform:rotate(1.8deg)}}
+
+/* 2 builder */
+.hire{gap:14px 12px}
+.mug{position:relative}
+.mug[aria-pressed=true]::after{content:"";position:absolute;right:-6px;top:-8px;width:28px;height:28px;border-radius:50%;background:var(--ink) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m7 12.5 3.4 3.4L17 9'/%3E%3C/svg%3E")}
+.opts.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.team{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;width:100%}
+.team .badge{--w:clamp(96px,11vw,150px);animation:drop .7s var(--ease) both;animation-delay:calc(var(--i)*.08s)}
+.team.t1 .badge{--w:min(290px,26vw)}.team.t2 .badge{--w:min(210px,19vw)}
+.team .badge:nth-child(odd){rotate:-2.5deg}.team .badge:nth-child(even){rotate:2deg}
+@keyframes drop{from{transform:translateY(-60px);opacity:0}}
+.team .bm{display:none}.team.t1 .bm{display:flex}
+.team:not(.t1) .bn{font-size:calc(var(--w)*.125);min-height:1.9em;margin-bottom:0}
+.team:not(.t1) .stamp{top:47%;font-size:calc(var(--w)*.17)}
+.ready .stamp{opacity:1;transform:rotate(-13deg);transition:transform .32s cubic-bezier(.5,0,.9,.6),opacity .1s;transition-delay:calc(.6s + var(--i)*.13s)}
+.note{font-size:15px;color:#55524a;margin-top:12px!important}
+
+/* 3 say it once */
+.job{max-width:480px;margin:auto;width:100%}
+.ask{background:var(--ink);color:var(--paper);border-radius:28px 28px 8px 28px;padding:20px 22px;font-size:18px;line-height:1.4;margin-left:32px}
+.row{display:flex;align-items:center;gap:14px;background:var(--paper);border-radius:22px;padding:10px 16px 10px 10px;margin-top:10px;opacity:0;transform:translateX(-70px);transition:transform .7s var(--ease),opacity .4s;transition-delay:calc(.5s + var(--i)*.35s)}
+.on .row{opacity:1;transform:none}
+.row svg{width:62px;height:62px;border-radius:15px;flex:none}
+.row b{display:block;font:700 20px/1.1 "Space Grotesk",sans-serif;letter-spacing:-.04em}
+.row span{font-size:16px}
+.yes{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:14px;min-height:62px;border-radius:99px;background:var(--paper);font:700 20px "Space Grotesk",sans-serif;letter-spacing:-.03em;transition:background .25s,color .25s;position:relative}
+.yes.ok{background:var(--ink);color:var(--paper);animation:press .35s}
+@keyframes press{40%{transform:scale(.94)}}
+.hand{position:absolute;width:34px;right:18%;bottom:-150px;transition:bottom .9s var(--ease),opacity .3s .5s}
+.hand.in{bottom:-14px}.yes.ok .hand{opacity:0}
+
+/* 4 two posts */
+.posts{max-width:500px;margin:auto;width:100%}
+.post{border-radius:26px;padding:20px 22px 24px;font-size:18px;line-height:1.42;color:var(--ink)}
+.post h3{font-size:19px;letter-spacing:-.03em;margin-bottom:10px;display:flex;align-items:center;gap:12px}
+.post h3 svg{width:46px;height:46px;border-radius:12px}
+.gen{background:#3a3a35;color:#d9d4c5;transition:transform .9s var(--ease) 1s;transform-origin:0 100%}
+.on .gen{transform:rotate(-4deg) translateY(6px)}
+.gen s{text-decoration-color:transparent;text-decoration-thickness:3px;transition:text-decoration-color .5s 1.1s}.on .gen s{text-decoration-color:var(--or)}
+.mine{background:var(--paper);position:relative;transform:translateY(90px);opacity:0;transition:transform .9s cubic-bezier(.3,1.3,.5,1) 1.3s,opacity .3s 1.3s}
+.on .mine{transform:none;opacity:1}
+.mine p{font-weight:500}
+
+/* 5 results */
+.audit{display:grid;gap:12px}
+.audit div{font:700 clamp(20px,2vw,28px)/1 "Space Grotesk",sans-serif;letter-spacing:-.04em}
+.audit i{display:block;height:clamp(58px,8vh,84px);border-radius:18px;margin-top:8px;transform:scaleX(0);transform-origin:left;transition:transform 1.3s var(--ease) .2s}
+.on .audit i{transform:none}
+.audit .a{background:var(--sand)}.audit .b{background:var(--or);width:14px;border-radius:7px;transition-delay:1.2s;transition-duration:.3s}
+.qs{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:26px}
+.qs blockquote{margin:0;border-radius:24px;padding:20px;background:var(--ink);color:var(--paper);font-size:17px;line-height:1.4;display:flex;flex-direction:column;justify-content:space-between;gap:18px}
+.qs blockquote:last-child{background:var(--or);color:var(--ink)}
+.qs b.n{display:block;font:700 clamp(38px,4vw,58px)/.95 "Space Grotesk",sans-serif;letter-spacing:-.06em;margin-bottom:8px}
+.qs footer{font-size:15px;line-height:1.3}
+.by{font-size:16px!important;margin-top:8px!important}
+
+/* 6 receipt */
+.till{max-width:430px;margin:auto;width:100%}
+.mouth{height:16px;border-radius:99px;background:var(--ink);position:relative;z-index:2}
+.roll{overflow:hidden;padding:0 14px;margin-top:-8px}
+.rec{background:var(--paper);padding:30px 22px 34px;transform:translateY(-101%);transition:transform 1.7s cubic-bezier(.3,.1,.3,1) .3s;--z:conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) 50%/16px 100%;-webkit-mask:var(--z);mask:var(--z)}
+.on .rec{transform:none}
+.rec li{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:2px dotted rgba(13,13,11,.28);font-weight:500;line-height:1.3}
+.rec ul{list-style:none;margin:0;padding:0}
+.rec li span{flex:none;color:#55524a}
+.rec s{text-decoration-thickness:2px}
+.tot{display:flex;align-items:baseline;justify-content:space-between;margin-top:16px;font:700 20px "Space Grotesk",sans-serif;letter-spacing:-.03em}
+.tot b{font-size:clamp(46px,5vw,60px);letter-spacing:-.07em;line-height:1}
+.tot small{margin-left:5px;font-size:16px;letter-spacing:-.02em}
+.buy .btn{width:100%;margin-top:16px;min-height:64px;font-size:19px}
+.buy p{margin-top:12px;font-size:15px;line-height:1.4;text-align:center}
+.buy a:not(.btn),.faq a,.co a:not(.btn){color:inherit;text-underline-offset:3px}
+
+/* 7 questions */
+.faq{align-items:start}
+.faq details{border-top:3px solid var(--ink)}.faq details:last-child{border-bottom:3px solid var(--ink)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:58px;padding:10px 0;font:600 clamp(18px,1.6vw,22px)/1.2 "Space Grotesk",sans-serif;letter-spacing:-.03em}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:30px;line-height:1;transition:transform .3s var(--ease)}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{padding:0 40px 20px 0}
+
+/* end */
+.end{align-items:flex-start;padding-bottom:0;flex-direction:column;justify-content:space-between;gap:40px}
+.end .big{width:100%;max-width:1160px;margin:0 auto}
+.end h2{font-size:clamp(50px,9.4vw,136px)}
+.end .txt p{margin-bottom:28px}
+.peek{width:100%;max-width:1160px;margin:0 auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(8px,2vw,24px)}
+.peek svg{display:block;width:100%;height:auto;margin-bottom:-18%;transform:translateY(100%);transition:transform .9s cubic-bezier(.3,1.35,.5,1)}
+.on .peek svg{transform:none}.peek svg:nth-child(2){transition-delay:.12s}.peek svg:nth-child(3){transition-delay:.24s}.peek svg:nth-child(4){transition-delay:.36s}
+.foot{width:100%;position:relative;background:var(--ink);font-size:14px;padding:14px 0 calc(16px + env(safe-area-inset-bottom));text-align:center;color:#b8b4a8}
+.foot a{color:inherit}
+
+
+.end h2{font-size:clamp(46px,8.6vw,124px)}
+.foot{box-shadow:0 0 0 100vmax var(--ink);clip-path:inset(0 -100vmax)}.foot nav{display:inline}.foot nav a{display:inline-block;padding:12px 8px}
+.foot span{display:block;padding:0 20px;font-size:14px}
+
+/* one fixed bar: buy, or keep reading */
+#pill{position:fixed;z-index:50;left:50%;bottom:calc(16px + env(safe-area-inset-bottom));transform:translate(-50%,150px);display:flex;align-items:center;gap:6px;padding:6px;border-radius:99px;background:var(--paper);box-shadow:0 0 0 1.5px var(--ink),0 14px 40px rgba(13,13,11,.35);transition:transform .5s var(--ease),visibility .5s;white-space:nowrap;visibility:hidden}
+#pill.v{transform:translate(-50%,0);visibility:visible}
+#pill .btn{min-height:50px;padding:0 22px;font-size:16px}#pill .btn:hover{transform:none}
+#pill .btn span{font-weight:500}
+#nx{width:50px;height:50px;flex:none;border:0;border-radius:50%;background:none;cursor:pointer;padding:0;display:grid;place-items:center}
+#nx svg{width:40px;height:40px}
+
+/* checkout */
+[hidden]{display:none!important}
+.lock{overflow:hidden}
+.co{position:fixed;inset:0;z-index:90;background:rgba(13,13,11,.72);display:flex;align-items:center;justify-content:center;padding:20px;opacity:0;transition:opacity .3s}
+.co.open{opacity:1}
+.cb{width:100%;max-width:520px;max-height:calc(100dvh - 40px);background:#fff;border-radius:32px;overflow:hidden;display:flex;flex-direction:column;transform:translateY(40px);transition:transform .45s var(--ease)}
+.co.open .cb{transform:none}
+.ch{display:flex;align-items:center;gap:12px;padding:12px 12px 12px 16px;background:var(--or)}
+.ch svg.f{width:54px;height:54px;flex:none}
+.ch b{display:block;font:700 21px/1.1 "Space Grotesk",sans-serif;letter-spacing:-.04em}.ch small{font-size:14px;line-height:1.3;display:block}.ch>div{flex:1}
+.cx{width:46px;height:46px;border:0;border-radius:50%;background:var(--ink);color:var(--paper);font-size:24px;line-height:1;cursor:pointer;flex:none}
+.cc{flex:1;overflow-y:auto;padding:16px;min-height:220px}
+.cl,.cf{text-align:center;padding:64px 12px}.cf .btn{margin-top:18px}.cf{padding:40px 12px}
+.ct{padding:12px 18px;background:var(--paper);font-size:14px;line-height:1.4;text-align:center}
+.done .cb{background:var(--or);align-items:center;text-align:center;padding:34px 26px;overflow:visible}
+.done .badge{--w:190px}.done h3{font-size:38px;letter-spacing:-.05em;line-height:.95;margin:26px 0 10px}.done .btn{margin-top:20px}
+.done .stamp{transition:transform .32s cubic-bezier(.5,0,.9,.6) .5s,opacity .1s .5s}.done.open .stamp{opacity:1;transform:rotate(-13deg)}
+
+@media(max-width:899px){
+.wrap{grid-template-columns:minmax(0,1fr);gap:32px}
+.panel{padding-top:52px;padding-bottom:104px}
+.end.panel{padding-bottom:0}.cover.panel{padding-bottom:26px}
+.sub{gap:16px;margin-top:14px}.sub p{max-width:none;font-size:18px;order:-1}.sub .btn{width:100%}
+.pile svg{max-width:300px;max-height:43svh}
+.desk{display:none}.desk.hired{display:grid;order:-1}
+.team .badge,.team.t2 .badge{--w:min(27vw,130px)}.team.t1 .badge{--w:min(48vw,210px)}.team.t2 .badge{--w:min(36vw,160px)}
+.team{gap:10px}
+.hire{gap:14px 10px}.mug{font-size:13px;letter-spacing:-.02em}.mug svg{border-radius:14px}
+.go .btn{flex:1 1 auto}
+.row{padding:7px 14px 7px 7px;margin-top:8px}.row svg{width:54px;height:54px}.ask{padding:16px 18px;font-size:17px}.qs{gap:10px}.qs blockquote{padding:16px;font-size:16px}
+.peek{gap:8px}
+#s2,#s6,#s7{padding-bottom:64px}
+}
+@media(max-width:480px){.hire{grid-template-columns:repeat(4,minmax(0,1fr))}.mug[aria-pressed=true] svg{box-shadow:0 0 0 2px var(--paper),0 0 0 5px var(--ink)}
+.co{padding:0;align-items:flex-end}.cb{border-radius:28px 28px 0 0;max-height:94dvh}}
+@media(max-width:360px){.opt{gap:9px;padding:10px;font-size:15px}.mug{font-size:12px;letter-spacing:-.045em}.tot b{font-size:38px}.tot>span:first-child{display:none}.tot{white-space:nowrap}#pill .btn{padding:0 16px}}
+@media(min-width:900px){h1{font-size:min(8vw,15vh,124px)}.posts,.job{margin-right:0}}
+</style>
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true" shape-rendering="crispEdges"><defs><symbol id="mon-research" viewBox="0 0 24 21"><rect x="7" y="1" width="1" height="1" fill="#1d1b17"/><rect x="16" y="1" width="1" height="1" fill="#1d1b17"/><rect x="6" y="2" width="1" height="1" fill="#1d1b17"/><rect x="7" y="2" width="1" height="1" fill="#ffd2bd"/><rect x="8" y="2" width="1" height="1" fill="#1d1b17"/><rect x="15" y="2" width="1" height="1" fill="#1d1b17"/><rect x="16" y="2" width="1" height="1" fill="#ffd2bd"/><rect x="17" y="2" width="1" height="1" fill="#1d1b17"/><rect x="7" y="3" width="1" height="1" fill="#1d1b17"/><rect x="8" y="3" width="1" height="1" fill="#ffd2bd"/><rect x="9" y="3" width="1" height="1" fill="#1d1b17"/><rect x="14" y="3" width="1" height="1" fill="#1d1b17"/><rect x="15" y="3" width="1" height="1" fill="#ffd2bd"/><rect x="16" y="3" width="1" height="1" fill="#1d1b17"/><rect x="7" y="4" width="1" height="1" fill="#1d1b17"/><rect x="8" y="4" width="1" height="1" fill="#ffd2bd"/><rect x="9" y="4" width="6" height="1" fill="#1d1b17"/><rect x="15" y="4" width="1" height="1" fill="#ffd2bd"/><rect x="16" y="4" width="1" height="1" fill="#1d1b17"/><rect x="7" y="5" width="1" height="1" fill="#1d1b17"/><rect x="8" y="5" width="8" height="1" fill="#f5a800"/><rect x="16" y="5" width="1" height="1" fill="#1d1b17"/><rect x="20" y="5" width="3" height="1" fill="#2f7fd8"/><rect x="6" y="6" width="1" height="1" fill="#1d1b17"/><rect x="7" y="6" width="10" height="1" fill="#f5a800"/><rect x="17" y="6" width="1" height="1" fill="#1d1b17"/><rect x="19" y="6" width="1" height="1" fill="#2f7fd8"/><rect x="20" y="6" width="1" height="1" fill="#bfe3ff"/><rect x="21" y="6" width="1" height="1" fill="#ffffff"/><rect x="22" y="6" width="1" height="1" fill="#bfe3ff"/><rect x="23" y="6" width="1" height="1" fill="#2f7fd8"/><rect x="5" y="7" width="1" height="1" fill="#1d1b17"/><rect x="6" y="7" width="2" height="1" fill="#f5a800"/><rect x="8" y="7" width="2" height="1" fill="#ffd566"/><rect x="10" y="7" width="1" height="1" fill="#f5a800"/><rect x="11" y="7" width="2" height="1" fill="#ffffff"/><rect x="13" y="7" width="5" height="1" fill="#f5a800"/><rect x="18" y="7" width="1" height="1" fill="#1d1b17"/><rect x="19" y="7" width="1" height="1" fill="#2f7fd8"/><rect x="20" y="7" width="3" height="1" fill="#bfe3ff"/><rect x="23" y="7" width="1" height="1" fill="#2f7fd8"/><rect x="5" y="8" width="1" height="1" fill="#1d1b17"/><rect x="6" y="8" width="2" height="1" fill="#f5a800"/><rect x="8" y="8" width="1" height="1" fill="#ffd566"/><rect x="9" y="8" width="1" height="1" fill="#f5a800"/><rect x="10" y="8" width="2" height="1" fill="#ffffff"/><rect x="12" y="8" width="1" height="1" fill="#1d1b17"/><rect x="13" y="8" width="1" height="1" fill="#ffffff"/><rect x="14" y="8" width="4" height="1" fill="#f5a800"/><rect x="18" y="8" width="1" height="1" fill="#1d1b17"/><rect x="19" y="8" width="1" height="1" fill="#2f7fd8"/><rect x="20" y="8" width="3" height="1" fill="#bfe3ff"/><rect x="23" y="8" width="1" height="1" fill="#2f7fd8"/><rect x="4" y="9" width="2" height="1" fill="#1d1b17"/><rect x="6" y="9" width="4" height="1" fill="#f5a800"/><rect x="10" y="9" width="1" height="1" fill="#ffffff"/><rect x="11" y="9" width="2" height="1" fill="#1d1b17"/><rect x="13" y="9" width="1" height="1" fill="#ffffff"/><rect x="14" y="9" width="4" height="1" fill="#f5a800"/><rect x="18" y="9" width="1" height="1" fill="#1d1b17"/><rect x="20" y="9" width="3" height="1" fill="#2f7fd8"/><rect x="3" y="10" width="1" height="1" fill="#1d1b17"/><rect x="4" y="10" width="1" height="1" fill="#f5a800"/><rect x="5" y="10" width="1" height="1" fill="#1d1b17"/><rect x="6" y="10" width="5" height="1" fill="#f5a800"/><rect x="11" y="10" width="2" height="1" fill="#ffffff"/><rect x="13" y="10" width="5" height="1" fill="#f5a800"/><rect x="18" y="10" width="3" height="1" fill="#1d1b17"/><rect x="3" y="11" width="1" height="1" fill="#1d1b17"/><rect x="4" y="11" width="5" height="1" fill="#f5a800"/><rect x="9" y="11" width="1" height="1" fill="#ff8fa3"/><rect x="10" y="11" width="4" height="1" fill="#f5a800"/><rect x="14" y="11" width="1" height="1" fill="#ff8fa3"/><rect x="15" y="11" width="5" height="1" fill="#f5a800"/><rect x="20" y="11" width="1" height="1" fill="#1d1b17"/><rect x="4" y="12" width="2" height="1" fill="#1d1b17"/><rect x="6" y="12" width="4" height="1" fill="#f5a800"/><rect x="10" y="12" width="2" height="1" fill="#1d1b17"/><rect x="12" y="12" width="1" height="1" fill="#ffffff"/><rect x="13" y="12" width="1" height="1" fill="#1d1b17"/><rect x="14" y="12" width="4" height="1" fill="#f5a800"/><rect x="18" y="12" width="2" height="1" fill="#1d1b17"/><rect x="5" y="13" width="1" height="1" fill="#1d1b17"/><rect x="6" y="13" width="12" height="1" fill="#f5a800"/><rect x="18" y="13" width="1" height="1" fill="#1d1b17"/><rect x="5" y="14" width="1" height="1" fill="#1d1b17"/><rect x="6" y="14" width="12" height="1" fill="#c98500"/><rect x="18" y="14" width="1" height="1" fill="#1d1b17"/><rect x="6" y="15" width="1" height="1" fill="#1d1b17"/><rect x="7" y="15" width="10" height="1" fill="#c98500"/><rect x="17" y="15" width="1" height="1" fill="#1d1b17"/><rect x="7" y="16" width="1" height="1" fill="#1d1b17"/><rect x="8" y="16" width="8" height="1" fill="#c98500"/><rect x="16" y="16" width="1" height="1" fill="#1d1b17"/><rect x="8" y="17" width="1" height="1" fill="#1d1b17"/><rect x="9" y="17" width="1" height="1" fill="#f5a800"/><rect x="10" y="17" width="4" height="1" fill="#1d1b17"/><rect x="14" y="17" width="1" height="1" fill="#f5a800"/><rect x="15" y="17" width="1" height="1" fill="#1d1b17"/><rect x="7" y="18" width="1" height="1" fill="#1d1b17"/><rect x="8" y="18" width="2" height="1" fill="#f5a800"/><rect x="10" y="18" width="1" height="1" fill="#1d1b17"/><rect x="13" y="18" width="1" height="1" fill="#1d1b17"/><rect x="14" y="18" width="2" height="1" fill="#f5a800"/><rect x="16" y="18" width="1" height="1" fill="#1d1b17"/><rect x="8" y="19" width="2" height="1" fill="#1d1b17"/><rect x="14" y="19" width="2" height="1" fill="#1d1b17"/></symbol><symbol id="mon-writer" viewBox="0 0 24 21"><rect x="7" y="1" width="1" height="1" fill="#1d1b17"/><rect x="16" y="1" width="1" height="1" fill="#1d1b17"/><rect x="6" y="2" width="1" height="1" fill="#1d1b17"/><rect x="7" y="2" width="1" height="1" fill="#ffd2bd"/><rect x="8" y="2" width="1" height="1" fill="#1d1b17"/><rect x="15" y="2" width="1" height="1" fill="#1d1b17"/><rect x="16" y="2" width="1" height="1" fill="#ffd2bd"/><rect x="17" y="2" width="1" height="1" fill="#1d1b17"/><rect x="7" y="3" width="1" height="1" fill="#1d1b17"/><rect x="8" y="3" width="1" height="1" fill="#ffd2bd"/><rect x="9" y="3" width="1" height="1" fill="#1d1b17"/><rect x="14" y="3" width="1" height="1" fill="#1d1b17"/><rect x="15" y="3" width="1" height="1" fill="#ffd2bd"/><rect x="16" y="3" width="1" height="1" fill="#1d1b17"/><rect x="20" y="3" width="1" height="1" fill="#ff8fa3"/><rect x="7" y="4" width="1" height="1" fill="#1d1b17"/><rect x="8" y="4" width="1" height="1" fill="#ffd2bd"/><rect x="9" y="4" width="6" height="1" fill="#1d1b17"/><rect x="15" y="4" width="1" height="1" fill="#ffd2bd"/><rect x="16" y="4" width="1" height="1" fill="#1d1b17"/><rect x="20" y="4" width="1" height="1" fill="#ffcc33"/><rect x="21" y="4" width="1" height="1" fill="#1d1b17"/><rect x="7" y="5" width="1" height="1" fill="#1d1b17"/><rect x="8" y="5" width="8" height="1" fill="#8a63f0"/><rect x="16" y="5" width="1" height="1" fill="#1d1b17"/><rect x="20" y="5" width="1" height="1" fill="#ffcc33"/><rect x="6" y="6" width="1" height="1" fill="#1d1b17"/><rect x="7" y="6" width="10" height="1" fill="#8a63f0"/><rect x="17" y="6" width="1" height="1" fill="#1d1b17"/><rect x="20" y="6" width="1" height="1" fill="#ffcc33"/><rect x="0" y="7" width="4" height="1" fill="#1d1b17"/><rect x="5" y="7" width="1" height="1" fill="#1d1b17"/><rect x="6" y="7" width="2" height="1" fill="#8a63f0"/><rect x="8" y="7" width="2" height="1" fill="#b79ffa"/><rect x="10" y="7" width="1" height="1" fill="#8a63f0"/><rect x="11" y="7" width="2" height="1" fill="#ffffff"/><rect x="13" y="7" width="5" height="1" fill="#8a63f0"/><rect x="18" y="7" width="1" height="1" fill="#1d1b17"/><rect x="20" y="7" width="1" height="1" fill="#ffcc33"/><rect x="0" y="8" width="1" height="1" fill="#1d1b17"/><rect x="1" y="8" width="2" height="1" fill="#ffffff"/><rect x="3" y="8" width="1" height="1" fill="#1d1b17"/><rect x="5" y="8" width="1" height="1" fill="#1d1b17"/><rect x="6" y="8" width="2" height="1" fill="#8a63f0"/><rect x="8" y="8" width="1" height="1" fill="#b79ffa"/><rect x="9" y="8" width="1" height="1" fill="#8a63f0"/><rect x="10" y="8" width="2" height="1" fill="#ffffff"/><rect x="12" y="8" width="1" height="1" fill="#1d1b17"/><rect x="13" y="8" width="1" height="1" fill="#ffffff"/><rect x="14" y="8" width="4" height="1" fill="#8a63f0"/><rect x="18" y="8" width="1" height="1" fill="#1d1b17"/><rect x="20" y="8" width="1" height="1" fill="#ffcc33"/><rect x="0" y="9" width="1" height="1" fill="#1d1b17"/><rect x="1" y="9" width="2" height="1" fill="#b8b4a8"/><rect x="3" y="9" width="3" height="1" fill="#1d1b17"/><rect x="6" y="9" width="4" height="1" fill="#8a63f0"/><rect x="10" y="9" width="1" height="1" fill="#ffffff"/><rect x="11" y="9" width="2" height="1" fill="#1d1b17"/><rect x="13" y="9" width="1" height="1" fill="#ffffff"/><rect x="14" y="9" width="4" height="1" fill="#8a63f0"/><rect x="18" y="9" width="1" height="1" fill="#1d1b17"/><rect x="20" y="9" width="1" height="1" fill="#ffcc33"/><rect x="21" y="9" width="1" height="1" fill="#1d1b17"/><rect x="0" y="10" width="1" height="1" fill="#1d1b17"/><rect x="1" y="10" width="2" height="1" fill="#ffffff"/><rect x="3" y="10" width="1" height="1" fill="#1d1b17"/><rect x="4" y="10" width="1" height="1" fill="#8a63f0"/><rect x="5" y="10" width="1" height="1" fill="#1d1b17"/><rect x="6" y="10" width="5" height="1" fill="#8a63f0"/><rect x="11" y="10" width="2" height="1" fill="#ffffff"/><rect x="13" y="10" width="5" height="1" fill="#8a63f0"/><rect x="18" y="10" width="2" height="1" fill="#1d1b17"/><rect x="20" y="10" width="1" height="1" fill="#f5deb3"/><rect x="0" y="11" width="1" height="1" fill="#1d1b17"/><rect x="1" y="11" width="2" height="1" fill="#b8b4a8"/><rect x="3" y="11" width="1" height="1" fill="#1d1b17"/><rect x="4" y="11" width="5" height="1" fill="#8a63f0"/><rect x="9" y="11" width="1" height="1" fill="#ff8fa3"/><rect x="10" y="11" width="4" height="1" fill="#8a63f0"/><rect x="14" y="11" width="1" height="1" fill="#ff8fa3"/><rect x="15" y="11" width="5" height="1" fill="#8a63f0"/><rect x="20" y="11" width="1" height="1" fill="#1d1b17"/><rect x="0" y="12" width="1" height="1" fill="#1d1b17"/><rect x="1" y="12" width="2" height="1" fill="#ffffff"/><rect x="3" y="12" width="3" height="1" fill="#1d1b17"/><rect x="6" y="12" width="4" height="1" fill="#8a63f0"/><rect x="10" y="12" width="2" height="1" fill="#1d1b17"/><rect x="12" y="12" width="1" height="1" fill="#ffffff"/><rect x="13" y="12" width="1" height="1" fill="#1d1b17"/><rect x="14" y="12" width="4" height="1" fill="#8a63f0"/><rect x="18" y="12" width="2" height="1" fill="#1d1b17"/><rect x="0" y="13" width="1" height="1" fill="#1d1b17"/><rect x="1" y="13" width="2" height="1" fill="#ffffff"/><rect x="3" y="13" width="1" height="1" fill="#1d1b17"/><rect x="5" y="13" width="1" height="1" fill="#1d1b17"/><rect x="6" y="13" width="12" height="1" fill="#8a63f0"/><rect x="18" y="13" width="1" height="1" fill="#1d1b17"/><rect x="0" y="14" width="4" height="1" fill="#1d1b17"/><rect x="5" y="14" width="1" height="1" fill="#1d1b17"/><rect x="6" y="14" width="12" height="1" fill="#6a45cf"/><rect x="18" y="14" width="1" height="1" fill="#1d1b17"/><rect x="6" y="15" width="1" height="1" fill="#1d1b17"/><rect x="7" y="15" width="10" height="1" fill="#6a45cf"/><rect x="17" y="15" width="1" height="1" fill="#1d1b17"/><rect x="7" y="16" width="1" height="1" fill="#1d1b17"/><rect x="8" y="16" width="8" height="1" fill="#6a45cf"/><rect x="16" y="16" width="1" height="1" fill="#1d1b17"/><rect x="8" y="17" width="1" height="1" fill="#1d1b17"/><rect x="9" y="17" width="1" height="1" fill="#8a63f0"/><rect x="10" y="17" width="4" height="1" fill="#1d1b17"/><rect x="14" y="17" width="1" height="1" fill="#8a63f0"/><rect x="15" y="17" width="1" height="1" fill="#1d1b17"/><rect x="7" y="18" width="1" height="1" fill="#1d1b17"/><rect x="8" y="18" width="2" height="1" fill="#8a63f0"/><rect x="10" y="18" width="1" height="1" fill="#1d1b17"/><rect x="13" y="18" width="1" height="1" fill="#1d1b17"/><rect x="14" y="18" width="2" height="1" fill="#8a63f0"/><rect x="16" y="18" width="1" height="1" fill="#1d1b17"/><rect x="8" y="19" width="2" height="1" fill="#1d1b17"/><rect x="14" y="19" width="2" height="1" fill="#1d1b17"/></symbol><symbol id="mon-editor" viewBox="0 0 24 21"><rect x="7" y="1" width="1" height="1" fill="#1d1b17"/><rect x="16" y="1" width="1" height="1" fill="#1d1b17"/><rect x="6" y="2" width="1" height="1" fill="#1d1b17"/><rect x="7" y="2" width="1" height="1" fill="#ffd2bd"/><rect x="8" y="2" width="1" height="1" fill="#1d1b17"/><rect x="15" y="2" width="1" height="1" fill="#1d1b17"/><rect x="16" y="2" width="1" height="1" fill="#ffd2bd"/><rect x="17" y="2" width="1" height="1" fill="#1d1b17"/><rect x="7" y="3" width="1" height="1" fill="#1d1b17"/><rect x="8" y="3" width="1" height="1" fill="#ffd2bd"/><rect x="9" y="3" width="1" height="1" fill="#1d1b17"/><rect x="14" y="3" width="1" height="1" fill="#1d1b17"/><rect x="15" y="3" width="1" height="1" fill="#ffd2bd"/><rect x="16" y="3" width="1" height="1" fill="#1d1b17"/><rect x="7" y="4" width="1" height="1" fill="#1d1b17"/><rect x="8" y="4" width="1" height="1" fill="#ffd2bd"/><rect x="9" y="4" width="6" height="1" fill="#1d1b17"/><rect x="15" y="4" width="1" height="1" fill="#ffd2bd"/><rect x="16" y="4" width="1" height="1" fill="#1d1b17"/><rect x="7" y="5" width="1" height="1" fill="#1d1b17"/><rect x="8" y="5" width="8" height="1" fill="#3b87f7"/><rect x="16" y="5" width="1" height="1" fill="#1d1b17"/><rect x="6" y="6" width="1" height="1" fill="#1d1b17"/><rect x="7" y="6" width="10" height="1" fill="#3b87f7"/><rect x="17" y="6" width="1" height="1" fill="#1d1b17"/><rect x="19" y="6" width="4" height="1" fill="#1d1b17"/><rect x="5" y="7" width="1" height="1" fill="#1d1b17"/><rect x="6" y="7" width="2" height="1" fill="#3b87f7"/><rect x="8" y="7" width="2" height="1" fill="#8dbcff"/><rect x="10" y="7" width="1" height="1" fill="#3b87f7"/><rect x="11" y="7" width="2" height="1" fill="#ffffff"/><rect x="13" y="7" width="5" height="1" fill="#3b87f7"/><rect x="18" y="7" width="2" height="1" fill="#1d1b17"/><rect x="20" y="7" width="1" height="1" fill="#ffffff"/><rect x="21" y="7" width="1" height="1" fill="#5ad1ff"/><rect x="22" y="7" width="1" height="1" fill="#1d1b17"/><rect x="5" y="8" width="1" height="1" fill="#1d1b17"/><rect x="6" y="8" width="2" height="1" fill="#3b87f7"/><rect x="8" y="8" width="1" height="1" fill="#8dbcff"/><rect x="9" y="8" width="1" height="1" fill="#3b87f7"/><rect x="10" y="8" width="2" height="1" fill="#ffffff"/><rect x="12" y="8" width="1" height="1" fill="#1d1b17"/><rect x="13" y="8" width="1" height="1" fill="#ffffff"/><rect x="14" y="8" width="4" height="1" fill="#3b87f7"/><rect x="18" y="8" width="2" height="1" fill="#1d1b17"/><rect x="20" y="8" width="2" height="1" fill="#5ad1ff"/><rect x="22" y="8" width="1" height="1" fill="#1d1b17"/><rect x="4" y="9" width="2" height="1" fill="#1d1b17"/><rect x="6" y="9" width="4" height="1" fill="#3b87f7"/><rect x="10" y="9" width="1" height="1" fill="#ffffff"/><rect x="11" y="9" width="2" height="1" fill="#1d1b17"/><rect x="13" y="9" width="1" height="1" fill="#ffffff"/><rect x="14" y="9" width="4" height="1" fill="#3b87f7"/><rect x="18" y="9" width="2" height="1" fill="#1d1b17"/><rect x="20" y="9" width="2" height="1" fill="#5ad1ff"/><rect x="22" y="9" width="1" height="1" fill="#1d1b17"/><rect x="3" y="10" width="1" height="1" fill="#1d1b17"/><rect x="4" y="10" width="1" height="1" fill="#3b87f7"/><rect x="5" y="10" width="1" height="1" fill="#1d1b17"/><rect x="6" y="10" width="5" height="1" fill="#3b87f7"/><rect x="11" y="10" width="2" height="1" fill="#ffffff"/><rect x="13" y="10" width="5" height="1" fill="#3b87f7"/><rect x="18" y="10" width="2" height="1" fill="#1d1b17"/><rect x="20" y="10" width="2" height="1" fill="#5ad1ff"/><rect x="22" y="10" width="1" height="1" fill="#1d1b17"/><rect x="3" y="11" width="1" height="1" fill="#1d1b17"/><rect x="4" y="11" width="5" height="1" fill="#3b87f7"/><rect x="9" y="11" width="1" height="1" fill="#ff8fa3"/><rect x="10" y="11" width="4" height="1" fill="#3b87f7"/><rect x="14" y="11" width="1" height="1" fill="#ff8fa3"/><rect x="15" y="11" width="4" height="1" fill="#3b87f7"/><rect x="19" y="11" width="4" height="1" fill="#1d1b17"/><rect x="4" y="12" width="2" height="1" fill="#1d1b17"/><rect x="6" y="12" width="4" height="1" fill="#3b87f7"/><rect x="10" y="12" width="2" height="1" fill="#1d1b17"/><rect x="12" y="12" width="1" height="1" fill="#ffffff"/><rect x="13" y="12" width="1" height="1" fill="#1d1b17"/><rect x="14" y="12" width="4" height="1" fill="#3b87f7"/><rect x="18" y="12" width="2" height="1" fill="#1d1b17"/><rect x="5" y="13" width="1" height="1" fill="#1d1b17"/><rect x="6" y="13" width="12" height="1" fill="#3b87f7"/><rect x="18" y="13" width="1" height="1" fill="#1d1b17"/><rect x="5" y="14" width="1" height="1" fill="#1d1b17"/><rect x="6" y="14" width="12" height="1" fill="#2467cf"/><rect x="18" y="14" width="1" height="1" fill="#1d1b17"/><rect x="6" y="15" width="1" height="1" fill="#1d1b17"/><rect x="7" y="15" width="10" height="1" fill="#2467cf"/><rect x="17" y="15" width="1" height="1" fill="#1d1b17"/><rect x="7" y="16" width="1" height="1" fill="#1d1b17"/><rect x="8" y="16" width="8" height="1" fill="#2467cf"/><rect x="16" y="16" width="1" height="1" fill="#1d1b17"/><rect x="8" y="17" width="1" height="1" fill="#1d1b17"/><rect x="9" y="17" width="1" height="1" fill="#3b87f7"/><rect x="10" y="17" width="4" height="1" fill="#1d1b17"/><rect x="14" y="17" width="1" height="1" fill="#3b87f7"/><rect x="15" y="17" width="1" height="1" fill="#1d1b17"/><rect x="7" y="18" width="1" height="1" fill="#1d1b17"/><rect x="8" y="18" width="2" height="1" fill="#3b87f7"/><rect x="10" y="18" width="1" height="1" fill="#1d1b17"/><rect x="13" y="18" width="1" height="1" fill="#1d1b17"/><rect x="14" y="18" width="2" height="1" fill="#3b87f7"/><rect x="16" y="18" width="1" height="1" fill="#1d1b17"/><rect x="8" y="19" width="2" height="1" fill="#1d1b17"/><rect x="14" y="19" width="2" height="1" fill="#1d1b17"/></symbol><symbol id="mon-ads" viewBox="0 0 24 21"><rect x="7" y="1" width="1" height="1" fill="#1d1b17"/><rect x="16" y="1" width="1" height="1" fill="#1d1b17"/><rect x="6" y="2" width="1" height="1" fill="#1d1b17"/><rect x="7" y="2" width="1" height="1" fill="#ffd2bd"/><rect x="8" y="2" width="1" height="1" fill="#1d1b17"/><rect x="15" y="2" width="1" height="1" fill="#1d1b17"/><rect x="16" y="2" width="1" height="1" fill="#ffd2bd"/><rect x="17" y="2" width="1" height="1" fill="#1d1b17"/><rect x="7" y="3" width="1" height="1" fill="#1d1b17"/><rect x="8" y="3" width="1" height="1" fill="#ffd2bd"/><rect x="9" y="3" width="1" height="1" fill="#1d1b17"/><rect x="14" y="3" width="1" height="1" fill="#1d1b17"/><rect x="15" y="3" width="1" height="1" fill="#ffd2bd"/><rect x="16" y="3" width="1" height="1" fill="#1d1b17"/><rect x="7" y="4" width="1" height="1" fill="#1d1b17"/><rect x="8" y="4" width="1" height="1" fill="#ffd2bd"/><rect x="9" y="4" width="6" height="1" fill="#1d1b17"/><rect x="15" y="4" width="1" height="1" fill="#ffd2bd"/><rect x="16" y="4" width="1" height="1" fill="#1d1b17"/><rect x="7" y="5" width="1" height="1" fill="#1d1b17"/><rect x="8" y="5" width="8" height="1" fill="#ff5b1f"/><rect x="16" y="5" width="1" height="1" fill="#1d1b17"/><rect x="6" y="6" width="1" height="1" fill="#1d1b17"/><rect x="7" y="6" width="10" height="1" fill="#ff5b1f"/><rect x="17" y="6" width="1" height="1" fill="#1d1b17"/><rect x="5" y="7" width="1" height="1" fill="#1d1b17"/><rect x="6" y="7" width="2" height="1" fill="#ff5b1f"/><rect x="8" y="7" width="2" height="1" fill="#ff9a6b"/><rect x="10" y="7" width="1" height="1" fill="#ff5b1f"/><rect x="11" y="7" width="2" height="1" fill="#ffffff"/><rect x="13" y="7" width="5" height="1" fill="#ff5b1f"/><rect x="18" y="7" width="1" height="1" fill="#1d1b17"/><rect x="22" y="7" width="2" height="1" fill="#1d1b17"/><rect x="5" y="8" width="1" height="1" fill="#1d1b17"/><rect x="6" y="8" width="2" height="1" fill="#ff5b1f"/><rect x="8" y="8" width="1" height="1" fill="#ff9a6b"/><rect x="9" y="8" width="1" height="1" fill="#ff5b1f"/><rect x="10" y="8" width="2" height="1" fill="#ffffff"/><rect x="12" y="8" width="1" height="1" fill="#1d1b17"/><rect x="13" y="8" width="1" height="1" fill="#ffffff"/><rect x="14" y="8" width="4" height="1" fill="#ff5b1f"/><rect x="18" y="8" width="1" height="1" fill="#1d1b17"/><rect x="21" y="8" width="1" height="1" fill="#1d1b17"/><rect x="22" y="8" width="1" height="1" fill="#fff3e0"/><rect x="23" y="8" width="1" height="1" fill="#1d1b17"/><rect x="4" y="9" width="2" height="1" fill="#1d1b17"/><rect x="6" y="9" width="4" height="1" fill="#ff5b1f"/><rect x="10" y="9" width="1" height="1" fill="#ffffff"/><rect x="11" y="9" width="2" height="1" fill="#1d1b17"/><rect x="13" y="9" width="1" height="1" fill="#ffffff"/><rect x="14" y="9" width="4" height="1" fill="#ff5b1f"/><rect x="18" y="9" width="1" height="1" fill="#1d1b17"/><rect x="20" y="9" width="1" height="1" fill="#1d1b17"/><rect x="21" y="9" width="2" height="1" fill="#fff3e0"/><rect x="23" y="9" width="1" height="1" fill="#1d1b17"/><rect x="3" y="10" width="1" height="1" fill="#1d1b17"/><rect x="4" y="10" width="1" height="1" fill="#ff5b1f"/><rect x="5" y="10" width="1" height="1" fill="#1d1b17"/><rect x="6" y="10" width="5" height="1" fill="#ff5b1f"/><rect x="11" y="10" width="2" height="1" fill="#ffffff"/><rect x="13" y="10" width="5" height="1" fill="#ff5b1f"/><rect x="18" y="10" width="2" height="1" fill="#1d1b17"/><rect x="20" y="10" width="1" height="1" fill="#fff3e0"/><rect x="21" y="10" width="2" height="1" fill="#ff5b1f"/><rect x="23" y="10" width="1" height="1" fill="#1d1b17"/><rect x="3" y="11" width="1" height="1" fill="#1d1b17"/><rect x="4" y="11" width="5" height="1" fill="#ff5b1f"/><rect x="9" y="11" width="1" height="1" fill="#ff8fa3"/><rect x="10" y="11" width="4" height="1" fill="#ff5b1f"/><rect x="14" y="11" width="1" height="1" fill="#ff8fa3"/><rect x="15" y="11" width="5" height="1" fill="#ff5b1f"/><rect x="20" y="11" width="1" height="1" fill="#1d1b17"/><rect x="21" y="11" width="2" height="1" fill="#fff3e0"/><rect x="23" y="11" width="1" height="1" fill="#1d1b17"/><rect x="4" y="12" width="2" height="1" fill="#1d1b17"/><rect x="6" y="12" width="4" height="1" fill="#ff5b1f"/><rect x="10" y="12" width="2" height="1" fill="#1d1b17"/><rect x="12" y="12" width="1" height="1" fill="#ffffff"/><rect x="13" y="12" width="1" height="1" fill="#1d1b17"/><rect x="14" y="12" width="4" height="1" fill="#ff5b1f"/><rect x="18" y="12" width="2" height="1" fill="#1d1b17"/><rect x="21" y="12" width="1" height="1" fill="#1d1b17"/><rect x="22" y="12" width="1" height="1" fill="#fff3e0"/><rect x="23" y="12" width="1" height="1" fill="#1d1b17"/><rect x="5" y="13" width="1" height="1" fill="#1d1b17"/><rect x="6" y="13" width="12" height="1" fill="#ff5b1f"/><rect x="18" y="13" width="1" height="1" fill="#1d1b17"/><rect x="22" y="13" width="2" height="1" fill="#1d1b17"/><rect x="5" y="14" width="1" height="1" fill="#1d1b17"/><rect x="6" y="14" width="12" height="1" fill="#d8441a"/><rect x="18" y="14" width="1" height="1" fill="#1d1b17"/><rect x="6" y="15" width="1" height="1" fill="#1d1b17"/><rect x="7" y="15" width="10" height="1" fill="#d8441a"/><rect x="17" y="15" width="1" height="1" fill="#1d1b17"/><rect x="7" y="16" width="1" height="1" fill="#1d1b17"/><rect x="8" y="16" width="8" height="1" fill="#d8441a"/><rect x="16" y="16" width="1" height="1" fill="#1d1b17"/><rect x="8" y="17" width="1" height="1" fill="#1d1b17"/><rect x="9" y="17" width="1" height="1" fill="#ff5b1f"/><rect x="10" y="17" width="4" height="1" fill="#1d1b17"/><rect x="14" y="17" width="1" height="1" fill="#ff5b1f"/><rect x="15" y="17" width="1" height="1" fill="#1d1b17"/><rect x="7" y="18" width="1" height="1" fill="#1d1b17"/><rect x="8" y="18" width="2" height="1" fill="#ff5b1f"/><rect x="10" y="18" width="1" height="1" fill="#1d1b17"/><rect x="13" y="18" width="1" height="1" fill="#1d1b17"/><rect x="14" y="18" width="2" height="1" fill="#ff5b1f"/><rect x="16" y="18" width="1" height="1" fill="#1d1b17"/><rect x="8" y="19" width="2" height="1" fill="#1d1b17"/><rect x="14" y="19" width="2" height="1" fill="#1d1b17"/></symbol><symbol id="mon-sales" viewBox="0 0 24 21"><rect x="7" y="1" width="1" height="1" fill="#1d1b17"/><rect x="16" y="1" width="1" height="1" fill="#1d1b17"/><rect x="6" y="2" width="1" height="1" fill="#1d1b17"/><rect x="7" y="2" width="1" height="1" fill="#ffd2bd"/><rect x="8" y="2" width="1" height="1" fill="#1d1b17"/><rect x="15" y="2" width="1" height="1" fill="#1d1b17"/><rect x="16" y="2" width="1" height="1" fill="#ffd2bd"/><rect x="17" y="2" width="1" height="1" fill="#1d1b17"/><rect x="7" y="3" width="1" height="1" fill="#1d1b17"/><rect x="8" y="3" width="1" height="1" fill="#ffd2bd"/><rect x="9" y="3" width="1" height="1" fill="#1d1b17"/><rect x="14" y="3" width="1" height="1" fill="#1d1b17"/><rect x="15" y="3" width="1" height="1" fill="#ffd2bd"/><rect x="16" y="3" width="1" height="1" fill="#1d1b17"/><rect x="7" y="4" width="1" height="1" fill="#1d1b17"/><rect x="8" y="4" width="1" height="1" fill="#ffd2bd"/><rect x="9" y="4" width="6" height="1" fill="#1d1b17"/><rect x="15" y="4" width="1" height="1" fill="#ffd2bd"/><rect x="16" y="4" width="1" height="1" fill="#1d1b17"/><rect x="7" y="5" width="1" height="1" fill="#1d1b17"/><rect x="8" y="5" width="8" height="1" fill="#2aa862"/><rect x="16" y="5" width="1" height="1" fill="#1d1b17"/><rect x="6" y="6" width="1" height="1" fill="#1d1b17"/><rect x="7" y="6" width="10" height="1" fill="#2aa862"/><rect x="17" y="6" width="1" height="1" fill="#1d1b17"/><rect x="5" y="7" width="1" height="1" fill="#1d1b17"/><rect x="6" y="7" width="2" height="1" fill="#2aa862"/><rect x="8" y="7" width="2" height="1" fill="#74d69f"/><rect x="10" y="7" width="1" height="1" fill="#2aa862"/><rect x="11" y="7" width="2" height="1" fill="#ffffff"/><rect x="13" y="7" width="5" height="1" fill="#2aa862"/><rect x="18" y="7" width="1" height="1" fill="#1d1b17"/><rect x="5" y="8" width="1" height="1" fill="#1d1b17"/><rect x="6" y="8" width="2" height="1" fill="#2aa862"/><rect x="8" y="8" width="1" height="1" fill="#74d69f"/><rect x="9" y="8" width="1" height="1" fill="#2aa862"/><rect x="10" y="8" width="2" height="1" fill="#ffffff"/><rect x="12" y="8" width="1" height="1" fill="#1d1b17"/><rect x="13" y="8" width="1" height="1" fill="#ffffff"/><rect x="14" y="8" width="4" height="1" fill="#2aa862"/><rect x="18" y="8" width="1" height="1" fill="#1d1b17"/><rect x="4" y="9" width="2" height="1" fill="#1d1b17"/><rect x="6" y="9" width="4" height="1" fill="#2aa862"/><rect x="10" y="9" width="1" height="1" fill="#ffffff"/><rect x="11" y="9" width="2" height="1" fill="#1d1b17"/><rect x="13" y="9" width="1" height="1" fill="#ffffff"/><rect x="14" y="9" width="4" height="1" fill="#2aa862"/><rect x="18" y="9" width="1" height="1" fill="#1d1b17"/><rect x="1" y="10" width="3" height="1" fill="#1d1b17"/><rect x="4" y="10" width="1" height="1" fill="#2aa862"/><rect x="5" y="10" width="1" height="1" fill="#1d1b17"/><rect x="6" y="10" width="5" height="1" fill="#2aa862"/><rect x="11" y="10" width="2" height="1" fill="#ffffff"/><rect x="13" y="10" width="5" height="1" fill="#2aa862"/><rect x="18" y="10" width="2" height="1" fill="#1d1b17"/><rect x="0" y="11" width="4" height="1" fill="#8b5a2b"/><rect x="4" y="11" width="5" height="1" fill="#2aa862"/><rect x="9" y="11" width="1" height="1" fill="#ff8fa3"/><rect x="10" y="11" width="4" height="1" fill="#2aa862"/><rect x="14" y="11" width="1" height="1" fill="#ff8fa3"/><rect x="15" y="11" width="5" height="1" fill="#2aa862"/><rect x="20" y="11" width="1" height="1" fill="#1d1b17"/><rect x="0" y="12" width="4" height="1" fill="#6b4220"/><rect x="4" y="12" width="2" height="1" fill="#1d1b17"/><rect x="6" y="12" width="4" height="1" fill="#2aa862"/><rect x="10" y="12" width="2" height="1" fill="#1d1b17"/><rect x="12" y="12" width="1" height="1" fill="#ffffff"/><rect x="13" y="12" width="1" height="1" fill="#1d1b17"/><rect x="14" y="12" width="4" height="1" fill="#2aa862"/><rect x="18" y="12" width="2" height="1" fill="#1d1b17"/><rect x="0" y="13" width="4" height="1" fill="#8b5a2b"/><rect x="5" y="13" width="1" height="1" fill="#1d1b17"/><rect x="6" y="13" width="5" height="1" fill="#2aa862"/><rect x="11" y="13" width="2" height="1" fill="#2f7fd8"/><rect x="13" y="13" width="5" height="1" fill="#2aa862"/><rect x="18" y="13" width="1" height="1" fill="#1d1b17"/><rect x="0" y="14" width="4" height="1" fill="#8b5a2b"/><rect x="5" y="14" width="1" height="1" fill="#1d1b17"/><rect x="6" y="14" width="5" height="1" fill="#1c8349"/><rect x="11" y="14" width="1" height="1" fill="#1f5fae"/><rect x="12" y="14" width="1" height="1" fill="#2f7fd8"/><rect x="13" y="14" width="5" height="1" fill="#1c8349"/><rect x="18" y="14" width="1" height="1" fill="#1d1b17"/><rect x="6" y="15" width="1" height="1" fill="#1d1b17"/><rect x="7" y="15" width="4" height="1" fill="#1c8349"/><rect x="11" y="15" width="1" height="1" fill="#2f7fd8"/><rect x="12" y="15" width="5" height="1" fill="#1c8349"/><rect x="17" y="15" width="1" height="1" fill="#1d1b17"/><rect x="7" y="16" width="1" height="1" fill="#1d1b17"/><rect x="8" y="16" width="8" height="1" fill="#1c8349"/><rect x="16" y="16" width="1" height="1" fill="#1d1b17"/><rect x="8" y="17" width="1" height="1" fill="#1d1b17"/><rect x="9" y="17" width="1" height="1" fill="#2aa862"/><rect x="10" y="17" width="4" height="1" fill="#1d1b17"/><rect x="14" y="17" width="1" height="1" fill="#2aa862"/><rect x="15" y="17" width="1" height="1" fill="#1d1b17"/><rect x="7" y="18" width="1" height="1" fill="#1d1b17"/><rect x="8" y="18" width="2" height="1" fill="#2aa862"/><rect x="10" y="18" width="1" height="1" fill="#1d1b17"/><rect x="13" y="18" width="1" height="1" fill="#1d1b17"/><rect x="14" y="18" width="2" height="1" fill="#2aa862"/><rect x="16" y="18" width="1" height="1" fill="#1d1b17"/><rect x="8" y="19" width="2" height="1" fill="#1d1b17"/><rect x="14" y="19" width="2" height="1" fill="#1d1b17"/></symbol><symbol id="mon-setter" viewBox="0 0 24 21"><rect x="16" y="0" width="8" height="1" fill="#1d1b17"/><rect x="7" y="1" width="1" height="1" fill="#1d1b17"/><rect x="16" y="1" width="1" height="1" fill="#1d1b17"/><rect x="17" y="1" width="6" height="1" fill="#ffffff"/><rect x="23" y="1" width="1" height="1" fill="#1d1b17"/><rect x="6" y="2" width="1" height="1" fill="#1d1b17"/><rect x="7" y="2" width="1" height="1" fill="#ffd2bd"/><rect x="8" y="2" width="1" height="1" fill="#1d1b17"/><rect x="15" y="2" width="2" height="1" fill="#1d1b17"/><rect x="17" y="2" width="1" height="1" fill="#ffffff"/><rect x="18" y="2" width="1" height="1" fill="#ef5a9a"/><rect x="19" y="2" width="1" height="1" fill="#ffffff"/><rect x="20" y="2" width="1" height="1" fill="#ef5a9a"/><rect x="21" y="2" width="1" height="1" fill="#ffffff"/><rect x="22" y="2" width="1" height="1" fill="#ef5a9a"/><rect x="23" y="2" width="1" height="1" fill="#1d1b17"/><rect x="7" y="3" width="1" height="1" fill="#1d1b17"/><rect x="8" y="3" width="1" height="1" fill="#ffd2bd"/><rect x="9" y="3" width="1" height="1" fill="#1d1b17"/><rect x="14" y="3" width="1" height="1" fill="#1d1b17"/><rect x="15" y="3" width="1" height="1" fill="#ffd2bd"/><rect x="16" y="3" width="1" height="1" fill="#1d1b17"/><rect x="17" y="3" width="6" height="1" fill="#ffffff"/><rect x="23" y="3" width="1" height="1" fill="#1d1b17"/><rect x="7" y="4" width="1" height="1" fill="#1d1b17"/><rect x="8" y="4" width="1" height="1" fill="#ffd2bd"/><rect x="9" y="4" width="6" height="1" fill="#1d1b17"/><rect x="15" y="4" width="1" height="1" fill="#ffd2bd"/><rect x="16" y="4" width="8" height="1" fill="#1d1b17"/><rect x="7" y="5" width="1" height="1" fill="#1d1b17"/><rect x="8" y="5" width="8" height="1" fill="#ef5a9a"/><rect x="16" y="5" width="2" height="1" fill="#1d1b17"/><rect x="6" y="6" width="1" height="1" fill="#1d1b17"/><rect x="7" y="6" width="10" height="1" fill="#ef5a9a"/><rect x="17" y="6" width="1" height="1" fill="#1d1b17"/><rect x="5" y="7" width="1" height="1" fill="#1d1b17"/><rect x="6" y="7" width="2" height="1" fill="#ef5a9a"/><rect x="8" y="7" width="2" height="1" fill="#ff9dc6"/><rect x="10" y="7" width="1" height="1" fill="#ef5a9a"/><rect x="11" y="7" width="2" height="1" fill="#ffffff"/><rect x="13" y="7" width="5" height="1" fill="#ef5a9a"/><rect x="18" y="7" width="1" height="1" fill="#1d1b17"/><rect x="5" y="8" width="1" height="1" fill="#1d1b17"/><rect x="6" y="8" width="2" height="1" fill="#ef5a9a"/><rect x="8" y="8" width="1" height="1" fill="#ff9dc6"/><rect x="9" y="8" width="1" height="1" fill="#ef5a9a"/><rect x="10" y="8" width="2" height="1" fill="#ffffff"/><rect x="12" y="8" width="1" height="1" fill="#1d1b17"/><rect x="13" y="8" width="1" height="1" fill="#ffffff"/><rect x="14" y="8" width="4" height="1" fill="#ef5a9a"/><rect x="18" y="8" width="1" height="1" fill="#1d1b17"/><rect x="4" y="9" width="2" height="1" fill="#1d1b17"/><rect x="6" y="9" width="4" height="1" fill="#ef5a9a"/><rect x="10" y="9" width="1" height="1" fill="#ffffff"/><rect x="11" y="9" width="2" height="1" fill="#1d1b17"/><rect x="13" y="9" width="1" height="1" fill="#ffffff"/><rect x="14" y="9" width="4" height="1" fill="#ef5a9a"/><rect x="18" y="9" width="1" height="1" fill="#1d1b17"/><rect x="3" y="10" width="1" height="1" fill="#1d1b17"/><rect x="4" y="10" width="1" height="1" fill="#ef5a9a"/><rect x="5" y="10" width="1" height="1" fill="#1d1b17"/><rect x="6" y="10" width="5" height="1" fill="#ef5a9a"/><rect x="11" y="10" width="2" height="1" fill="#ffffff"/><rect x="13" y="10" width="5" height="1" fill="#ef5a9a"/><rect x="18" y="10" width="2" height="1" fill="#1d1b17"/><rect x="3" y="11" width="1" height="1" fill="#1d1b17"/><rect x="4" y="11" width="5" height="1" fill="#ef5a9a"/><rect x="9" y="11" width="1" height="1" fill="#ff8fa3"/><rect x="10" y="11" width="4" height="1" fill="#ef5a9a"/><rect x="14" y="11" width="1" height="1" fill="#ff8fa3"/><rect x="15" y="11" width="5" height="1" fill="#ef5a9a"/><rect x="20" y="11" width="1" height="1" fill="#1d1b17"/><rect x="4" y="12" width="2" height="1" fill="#1d1b17"/><rect x="6" y="12" width="4" height="1" fill="#ef5a9a"/><rect x="10" y="12" width="2" height="1" fill="#1d1b17"/><rect x="12" y="12" width="1" height="1" fill="#ffffff"/><rect x="13" y="12" width="1" height="1" fill="#1d1b17"/><rect x="14" y="12" width="4" height="1" fill="#ef5a9a"/><rect x="18" y="12" width="2" height="1" fill="#1d1b17"/><rect x="5" y="13" width="1" height="1" fill="#1d1b17"/><rect x="6" y="13" width="12" height="1" fill="#ef5a9a"/><rect x="18" y="13" width="1" height="1" fill="#1d1b17"/><rect x="5" y="14" width="1" height="1" fill="#1d1b17"/><rect x="6" y="14" width="12" height="1" fill="#cc3c7b"/><rect x="18" y="14" width="1" height="1" fill="#1d1b17"/><rect x="6" y="15" width="1" height="1" fill="#1d1b17"/><rect x="7" y="15" width="10" height="1" fill="#cc3c7b"/><rect x="17" y="15" width="1" height="1" fill="#1d1b17"/><rect x="7" y="16" width="1" height="1" fill="#1d1b17"/><rect x="8" y="16" width="8" height="1" fill="#cc3c7b"/><rect x="16" y="16" width="1" height="1" fill="#1d1b17"/><rect x="8" y="17" width="1" height="1" fill="#1d1b17"/><rect x="9" y="17" width="1" height="1" fill="#ef5a9a"/><rect x="10" y="17" width="4" height="1" fill="#1d1b17"/><rect x="14" y="17" width="1" height="1" fill="#ef5a9a"/><rect x="15" y="17" width="1" height="1" fill="#1d1b17"/><rect x="7" y="18" width="1" height="1" fill="#1d1b17"/><rect x="8" y="18" width="2" height="1" fill="#ef5a9a"/><rect x="10" y="18" width="1" height="1" fill="#1d1b17"/><rect x="13" y="18" width="1" height="1" fill="#1d1b17"/><rect x="14" y="18" width="2" height="1" fill="#ef5a9a"/><rect x="16" y="18" width="1" height="1" fill="#1d1b17"/><rect x="8" y="19" width="2" height="1" fill="#1d1b17"/><rect x="14" y="19" width="2" height="1" fill="#1d1b17"/></symbol><symbol id="mon-support" viewBox="0 0 24 21"><rect x="7" y="1" width="1" height="1" fill="#1d1b17"/><rect x="16" y="1" width="1" height="1" fill="#1d1b17"/><rect x="6" y="2" width="1" height="1" fill="#1d1b17"/><rect x="7" y="2" width="1" height="1" fill="#ffd2bd"/><rect x="8" y="2" width="1" height="1" fill="#1d1b17"/><rect x="15" y="2" width="1" height="1" fill="#1d1b17"/><rect x="16" y="2" width="1" height="1" fill="#ffd2bd"/><rect x="17" y="2" width="1" height="1" fill="#1d1b17"/><rect x="7" y="3" width="10" height="1" fill="#3a3a35"/><rect x="6" y="4" width="1" height="1" fill="#3a3a35"/><rect x="7" y="4" width="1" height="1" fill="#1d1b17"/><rect x="8" y="4" width="1" height="1" fill="#ffd2bd"/><rect x="9" y="4" width="6" height="1" fill="#1d1b17"/><rect x="15" y="4" width="1" height="1" fill="#ffd2bd"/><rect x="16" y="4" width="1" height="1" fill="#1d1b17"/><rect x="17" y="4" width="1" height="1" fill="#3a3a35"/><rect x="7" y="5" width="1" height="1" fill="#1d1b17"/><rect x="8" y="5" width="8" height="1" fill="#12a5a0"/><rect x="16" y="5" width="1" height="1" fill="#1d1b17"/><rect x="6" y="6" width="1" height="1" fill="#1d1b17"/><rect x="7" y="6" width="10" height="1" fill="#12a5a0"/><rect x="17" y="6" width="1" height="1" fill="#1d1b17"/><rect x="5" y="7" width="1" height="1" fill="#1d1b17"/><rect x="6" y="7" width="2" height="1" fill="#12a5a0"/><rect x="8" y="7" width="2" height="1" fill="#66d3cf"/><rect x="10" y="7" width="1" height="1" fill="#12a5a0"/><rect x="11" y="7" width="2" height="1" fill="#ffffff"/><rect x="13" y="7" width="5" height="1" fill="#12a5a0"/><rect x="18" y="7" width="1" height="1" fill="#1d1b17"/><rect x="4" y="8" width="2" height="1" fill="#3a3a35"/><rect x="6" y="8" width="2" height="1" fill="#12a5a0"/><rect x="8" y="8" width="1" height="1" fill="#66d3cf"/><rect x="9" y="8" width="1" height="1" fill="#12a5a0"/><rect x="10" y="8" width="2" height="1" fill="#ffffff"/><rect x="12" y="8" width="1" height="1" fill="#1d1b17"/><rect x="13" y="8" width="1" height="1" fill="#ffffff"/><rect x="14" y="8" width="4" height="1" fill="#12a5a0"/><rect x="18" y="8" width="2" height="1" fill="#3a3a35"/><rect x="4" y="9" width="2" height="1" fill="#3a3a35"/><rect x="6" y="9" width="4" height="1" fill="#12a5a0"/><rect x="10" y="9" width="1" height="1" fill="#ffffff"/><rect x="11" y="9" width="2" height="1" fill="#1d1b17"/><rect x="13" y="9" width="1" height="1" fill="#ffffff"/><rect x="14" y="9" width="4" height="1" fill="#12a5a0"/><rect x="18" y="9" width="2" height="1" fill="#3a3a35"/><rect x="3" y="10" width="1" height="1" fill="#1d1b17"/><rect x="4" y="10" width="1" height="1" fill="#12a5a0"/><rect x="5" y="10" width="1" height="1" fill="#1d1b17"/><rect x="6" y="10" width="5" height="1" fill="#12a5a0"/><rect x="11" y="10" width="2" height="1" fill="#ffffff"/><rect x="13" y="10" width="5" height="1" fill="#12a5a0"/><rect x="18" y="10" width="1" height="1" fill="#3a3a35"/><rect x="19" y="10" width="1" height="1" fill="#1d1b17"/><rect x="3" y="11" width="1" height="1" fill="#1d1b17"/><rect x="4" y="11" width="5" height="1" fill="#12a5a0"/><rect x="9" y="11" width="1" height="1" fill="#ff8fa3"/><rect x="10" y="11" width="4" height="1" fill="#12a5a0"/><rect x="14" y="11" width="1" height="1" fill="#ff8fa3"/><rect x="15" y="11" width="2" height="1" fill="#12a5a0"/><rect x="17" y="11" width="1" height="1" fill="#3a3a35"/><rect x="18" y="11" width="2" height="1" fill="#12a5a0"/><rect x="20" y="11" width="1" height="1" fill="#1d1b17"/><rect x="4" y="12" width="2" height="1" fill="#1d1b17"/><rect x="6" y="12" width="4" height="1" fill="#12a5a0"/><rect x="10" y="12" width="2" height="1" fill="#1d1b17"/><rect x="12" y="12" width="1" height="1" fill="#ffffff"/><rect x="13" y="12" width="1" height="1" fill="#1d1b17"/><rect x="14" y="12" width="2" height="1" fill="#12a5a0"/><rect x="16" y="12" width="1" height="1" fill="#3a3a35"/><rect x="17" y="12" width="1" height="1" fill="#12a5a0"/><rect x="18" y="12" width="2" height="1" fill="#1d1b17"/><rect x="5" y="13" width="1" height="1" fill="#1d1b17"/><rect x="6" y="13" width="12" height="1" fill="#12a5a0"/><rect x="18" y="13" width="1" height="1" fill="#1d1b17"/><rect x="5" y="14" width="1" height="1" fill="#1d1b17"/><rect x="6" y="14" width="12" height="1" fill="#0b807c"/><rect x="18" y="14" width="1" height="1" fill="#1d1b17"/><rect x="6" y="15" width="1" height="1" fill="#1d1b17"/><rect x="7" y="15" width="10" height="1" fill="#0b807c"/><rect x="17" y="15" width="1" height="1" fill="#1d1b17"/><rect x="7" y="16" width="1" height="1" fill="#1d1b17"/><rect x="8" y="16" width="8" height="1" fill="#0b807c"/><rect x="16" y="16" width="1" height="1" fill="#1d1b17"/><rect x="8" y="17" width="1" height="1" fill="#1d1b17"/><rect x="9" y="17" width="1" height="1" fill="#12a5a0"/><rect x="10" y="17" width="4" height="1" fill="#1d1b17"/><rect x="14" y="17" width="1" height="1" fill="#12a5a0"/><rect x="15" y="17" width="1" height="1" fill="#1d1b17"/><rect x="7" y="18" width="1" height="1" fill="#1d1b17"/><rect x="8" y="18" width="2" height="1" fill="#12a5a0"/><rect x="10" y="18" width="1" height="1" fill="#1d1b17"/><rect x="13" y="18" width="1" height="1" fill="#1d1b17"/><rect x="14" y="18" width="2" height="1" fill="#12a5a0"/><rect x="16" y="18" width="1" height="1" fill="#1d1b17"/><rect x="8" y="19" width="2" height="1" fill="#1d1b17"/><rect x="14" y="19" width="2" height="1" fill="#1d1b17"/></symbol><symbol id="mon-assistant" viewBox="0 0 24 21"><rect x="7" y="1" width="1" height="1" fill="#1d1b17"/><rect x="16" y="1" width="1" height="1" fill="#1d1b17"/><rect x="6" y="2" width="1" height="1" fill="#1d1b17"/><rect x="7" y="2" width="1" height="1" fill="#ffd2bd"/><rect x="8" y="2" width="1" height="1" fill="#1d1b17"/><rect x="15" y="2" width="1" height="1" fill="#1d1b17"/><rect x="16" y="2" width="1" height="1" fill="#ffd2bd"/><rect x="17" y="2" width="1" height="1" fill="#1d1b17"/><rect x="7" y="3" width="1" height="1" fill="#1d1b17"/><rect x="8" y="3" width="1" height="1" fill="#ffd2bd"/><rect x="9" y="3" width="1" height="1" fill="#1d1b17"/><rect x="14" y="3" width="1" height="1" fill="#1d1b17"/><rect x="15" y="3" width="1" height="1" fill="#ffd2bd"/><rect x="16" y="3" width="1" height="1" fill="#1d1b17"/><rect x="7" y="4" width="1" height="1" fill="#1d1b17"/><rect x="8" y="4" width="1" height="1" fill="#ffd2bd"/><rect x="9" y="4" width="6" height="1" fill="#1d1b17"/><rect x="15" y="4" width="1" height="1" fill="#ffd2bd"/><rect x="16" y="4" width="1" height="1" fill="#1d1b17"/><rect x="7" y="5" width="1" height="1" fill="#1d1b17"/><rect x="8" y="5" width="8" height="1" fill="#e5484d"/><rect x="16" y="5" width="1" height="1" fill="#1d1b17"/><rect x="6" y="6" width="1" height="1" fill="#1d1b17"/><rect x="7" y="6" width="3" height="1" fill="#e5484d"/><rect x="10" y="6" width="4" height="1" fill="#3a3a35"/><rect x="14" y="6" width="3" height="1" fill="#e5484d"/><rect x="17" y="6" width="1" height="1" fill="#1d1b17"/><rect x="19" y="6" width="2" height="1" fill="#8b5a2b"/><rect x="21" y="6" width="1" height="1" fill="#b8b4a8"/><rect x="22" y="6" width="2" height="1" fill="#8b5a2b"/><rect x="5" y="7" width="1" height="1" fill="#1d1b17"/><rect x="6" y="7" width="2" height="1" fill="#e5484d"/><rect x="8" y="7" width="1" height="1" fill="#ff8f8f"/><rect x="9" y="7" width="1" height="1" fill="#3a3a35"/><rect x="10" y="7" width="1" height="1" fill="#e5484d"/><rect x="11" y="7" width="2" height="1" fill="#ffffff"/><rect x="13" y="7" width="1" height="1" fill="#e5484d"/><rect x="14" y="7" width="1" height="1" fill="#3a3a35"/><rect x="15" y="7" width="3" height="1" fill="#e5484d"/><rect x="18" y="7" width="1" height="1" fill="#1d1b17"/><rect x="19" y="7" width="1" height="1" fill="#8b5a2b"/><rect x="20" y="7" width="3" height="1" fill="#ffffff"/><rect x="23" y="7" width="1" height="1" fill="#8b5a2b"/><rect x="5" y="8" width="1" height="1" fill="#1d1b17"/><rect x="6" y="8" width="2" height="1" fill="#e5484d"/><rect x="8" y="8" width="1" height="1" fill="#ff8f8f"/><rect x="9" y="8" width="1" height="1" fill="#3a3a35"/><rect x="10" y="8" width="2" height="1" fill="#ffffff"/><rect x="12" y="8" width="1" height="1" fill="#1d1b17"/><rect x="13" y="8" width="1" height="1" fill="#ffffff"/><rect x="14" y="8" width="1" height="1" fill="#3a3a35"/><rect x="15" y="8" width="3" height="1" fill="#e5484d"/><rect x="18" y="8" width="1" height="1" fill="#1d1b17"/><rect x="19" y="8" width="1" height="1" fill="#8b5a2b"/><rect x="20" y="8" width="3" height="1" fill="#b8b4a8"/><rect x="23" y="8" width="1" height="1" fill="#8b5a2b"/><rect x="4" y="9" width="2" height="1" fill="#1d1b17"/><rect x="6" y="9" width="3" height="1" fill="#e5484d"/><rect x="9" y="9" width="1" height="1" fill="#3a3a35"/><rect x="10" y="9" width="1" height="1" fill="#ffffff"/><rect x="11" y="9" width="2" height="1" fill="#1d1b17"/><rect x="13" y="9" width="1" height="1" fill="#ffffff"/><rect x="14" y="9" width="1" height="1" fill="#3a3a35"/><rect x="15" y="9" width="3" height="1" fill="#e5484d"/><rect x="18" y="9" width="1" height="1" fill="#1d1b17"/><rect x="19" y="9" width="1" height="1" fill="#8b5a2b"/><rect x="20" y="9" width="3" height="1" fill="#ffffff"/><rect x="23" y="9" width="1" height="1" fill="#8b5a2b"/><rect x="3" y="10" width="1" height="1" fill="#1d1b17"/><rect x="4" y="10" width="1" height="1" fill="#e5484d"/><rect x="5" y="10" width="1" height="1" fill="#1d1b17"/><rect x="6" y="10" width="3" height="1" fill="#e5484d"/><rect x="9" y="10" width="1" height="1" fill="#3a3a35"/><rect x="10" y="10" width="1" height="1" fill="#e5484d"/><rect x="11" y="10" width="2" height="1" fill="#ffffff"/><rect x="13" y="10" width="1" height="1" fill="#e5484d"/><rect x="14" y="10" width="1" height="1" fill="#3a3a35"/><rect x="15" y="10" width="3" height="1" fill="#e5484d"/><rect x="18" y="10" width="1" height="1" fill="#1d1b17"/><rect x="19" y="10" width="1" height="1" fill="#8b5a2b"/><rect x="20" y="10" width="3" height="1" fill="#b8b4a8"/><rect x="23" y="10" width="1" height="1" fill="#8b5a2b"/><rect x="3" y="11" width="1" height="1" fill="#1d1b17"/><rect x="4" y="11" width="5" height="1" fill="#e5484d"/><rect x="9" y="11" width="1" height="1" fill="#ff8fa3"/><rect x="10" y="11" width="4" height="1" fill="#3a3a35"/><rect x="14" y="11" width="1" height="1" fill="#ff8fa3"/><rect x="15" y="11" width="4" height="1" fill="#e5484d"/><rect x="19" y="11" width="1" height="1" fill="#8b5a2b"/><rect x="20" y="11" width="3" height="1" fill="#ffffff"/><rect x="23" y="11" width="1" height="1" fill="#8b5a2b"/><rect x="4" y="12" width="2" height="1" fill="#1d1b17"/><rect x="6" y="12" width="4" height="1" fill="#e5484d"/><rect x="10" y="12" width="2" height="1" fill="#1d1b17"/><rect x="12" y="12" width="1" height="1" fill="#ffffff"/><rect x="13" y="12" width="1" height="1" fill="#1d1b17"/><rect x="14" y="12" width="4" height="1" fill="#e5484d"/><rect x="18" y="12" width="1" height="1" fill="#1d1b17"/><rect x="19" y="12" width="5" height="1" fill="#8b5a2b"/><rect x="5" y="13" width="1" height="1" fill="#1d1b17"/><rect x="6" y="13" width="12" height="1" fill="#e5484d"/><rect x="18" y="13" width="1" height="1" fill="#1d1b17"/><rect x="5" y="14" width="1" height="1" fill="#1d1b17"/><rect x="6" y="14" width="12" height="1" fill="#bd3137"/><rect x="18" y="14" width="1" height="1" fill="#1d1b17"/><rect x="6" y="15" width="1" height="1" fill="#1d1b17"/><rect x="7" y="15" width="10" height="1" fill="#bd3137"/><rect x="17" y="15" width="1" height="1" fill="#1d1b17"/><rect x="7" y="16" width="1" height="1" fill="#1d1b17"/><rect x="8" y="16" width="8" height="1" fill="#bd3137"/><rect x="16" y="16" width="1" height="1" fill="#1d1b17"/><rect x="8" y="17" width="1" height="1" fill="#1d1b17"/><rect x="9" y="17" width="1" height="1" fill="#e5484d"/><rect x="10" y="17" width="4" height="1" fill="#1d1b17"/><rect x="14" y="17" width="1" height="1" fill="#e5484d"/><rect x="15" y="17" width="1" height="1" fill="#1d1b17"/><rect x="7" y="18" width="1" height="1" fill="#1d1b17"/><rect x="8" y="18" width="2" height="1" fill="#e5484d"/><rect x="10" y="18" width="1" height="1" fill="#1d1b17"/><rect x="13" y="18" width="1" height="1" fill="#1d1b17"/><rect x="14" y="18" width="2" height="1" fill="#e5484d"/><rect x="16" y="18" width="1" height="1" fill="#1d1b17"/><rect x="8" y="19" width="2" height="1" fill="#1d1b17"/><rect x="14" y="19" width="2" height="1" fill="#1d1b17"/></symbol></defs></svg>
-<a class="skip" href="#main">Skip to content</a>
-
-<header class="hdr">
-  <div class="wrap nav">
-    <a class="logo" href="#top" aria-label="Team of One, back to top"><svg class="mark" viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><rect width="8" height="8" rx="1.6" fill="#ff5b1f" shape-rendering="auto"/><path fill="#fff" d="M3 2h2v1h1v2H5v1H3V5H2V3h1z"/><path fill="#16110e" d="M4 3h1v2H3V4h1z"/></svg>team of one</a>
-    <nav class="nl" aria-label="Main"><a href="#team">AI team</a><a href="#how">How it works</a><a href="#reviews">Reviews</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></nav>
-    <a class="btn sm" href="https://whop.com/checkout/plan_dOhdkjz7z3sBC" data-checkout data-track="nav_join">Hire my AI team</a>
-  </div>
-</header>
-
 <main id="main">
-<!-- HERO -->
-<section class="hero" id="top">
-  <div class="wrap hg">
-    <div class="ht">
-      <h1><span>Stop doing every job.</span> <em>Hire your AI team.</em></h1>
-      <p class="lede">15+ AI employees, built for you inside Claude. They <b>post your content</b>, <b>run your ads</b> and <b>answer your leads</b>.</p>
-      <div class="hcta"><a class="btn " href="https://whop.com/checkout/plan_dOhdkjz7z3sBC" data-checkout data-track="hero_cta">Hire my AI team<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="lnk" href="#team">Meet the team</a></div>
-      <p class="terms"><b>$29.99 a month.</b> Cancel anytime. 14-day money-back guarantee.</p>
-    </div>
-    <div class="stage" role="img" aria-label="Example: you send one request, and the Scriptwriter, DM Setter and Ads Manager each finish their part">
-      <div class="crew"><svg class="mon " viewBox="0 0 24 21" shape-rendering="crispEdges" aria-hidden="true"><use href="#mon-research"/></svg><svg class="mon " viewBox="0 0 24 21" shape-rendering="crispEdges" aria-hidden="true"><use href="#mon-writer"/></svg><svg class="mon " viewBox="0 0 24 21" shape-rendering="crispEdges" aria-hidden="true"><use href="#mon-ads"/></svg><svg class="mon " viewBox="0 0 24 21" shape-rendering="crispEdges" aria-hidden="true"><use href="#mon-setter"/></svg><svg class="mon " viewBox="0 0 24 21" shape-rendering="crispEdges" aria-hidden="true"><use href="#mon-editor"/></svg></div>
-      <div class="card">
-        <p class="ask">I’m launching a new offer. Write the posts, answer the DMs and get the ads live.</p>
-        <ul class="jobs"><li class="done c-writer"><svg class="mon " viewBox="0 0 24 21" shape-rendering="crispEdges" aria-hidden="true"><use href="#mon-writer"/></svg><span><b>Scriptwriter</b><small>3 posts written</small></span><i class="st"><svg class="ck" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg></i></li><li class="done c-setter"><svg class="mon " viewBox="0 0 24 21" shape-rendering="crispEdges" aria-hidden="true"><use href="#mon-setter"/></svg><span><b>DM Setter</b><small>12 DMs answered</small></span><i class="st"><svg class="ck" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg></i></li><li class="done c-ads"><svg class="mon " viewBox="0 0 24 21" shape-rendering="crispEdges" aria-hidden="true"><use href="#mon-ads"/></svg><span><b>Ads Manager</b><small>Campaign ready</small></span><i class="st"><svg class="ck" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg></i></li></ul>
-        <p class="yes">Waiting for your yes <span>Approve</span></p>
-      </div>
-    </div>
-  </div>
+
+<section class="panel ora cover" id="s0">
+<a class="logo" href="#s0">team of one</a>
+<svg id="strap" aria-hidden="true"><path fill="#0d0d0b"/><path fill="#0d0d0b"/><rect width="26" height="22" rx="6" fill="#0d0d0b"/></svg>
+<div id="hang" aria-hidden="true"></div>
+<div class="in">
+<h1><span class="l"><del class="strike" style="display:inline-block;position:relative">Do it all yourself.</del></span> <span class="l"><span>Hire your AI team.</span></span></h1>
+<div class="sub"><a class="btn" href="#s2" id="start">Pick my AI team</a><p>15+ AI employees that work inside Claude. They write, edit, sell and reply.<small>$29.99 a month. 14-day money-back guarantee.</small></p></div>
+</div>
 </section>
 
-<!-- RESULTS -->
-<section class="proof" aria-label="Member results">
-  <div class="wrap">
-    <p class="pl"><b>800+ members</b> already work with an AI team</p>
-    <dl class="res">
-      <div><dt>30%</dt><dd>more qualified leads<small>Greg, GrowthPulse</small></dd></div>
-      <div><dt>3 days to 15 min</dt><dd>for an SEO audit<small>Kevin, CommerceLab</small></dd></div>
-      <div><dt>10+ hours</dt><dd>back every week<small>Tyler, agency owner</small></dd></div>
-    </dl>
-    <p class="note">Real results from members, shared with permission. Not typical, and not a promise of your results.</p>
-  </div>
-</section>
+<section class="panel ink" id="s1"><div class="wrap">
+<div class="txt rise">
+<h2>You're the whole company.</h2>
+<p>Writer. Editor. Ads buyer. Support. And then your actual job.</p>
+<p class="say">You don't need more hours. You need a team.</p>
+</div>
+<div class="pile"><svg viewBox="0 0 500 580" role="img" aria-label="A tired character balancing seven jobs on its head">
+<g font-family="Space Grotesk,sans-serif" font-weight="700" font-size="31" letter-spacing="-1.2"><g class="tower"><g class="t" style="transition-delay:0.15s"><g transform="translate(236 402) rotate(-1.5)"><rect x="-176.0" y="-29" width="352" height="58" rx="18" fill="#ff5b1f" stroke="#0d0d0b" stroke-width="4"/><text text-anchor="middle" y="10" fill="#0d0d0b">Do the actual job</text></g></g><g class="t" style="transition-delay:0.37s"><g transform="translate(266 341) rotate(2)"><rect x="-156.0" y="-29" width="312" height="58" rx="18" fill="#f2efe6" stroke="#0d0d0b" stroke-width="4"/><text text-anchor="middle" y="10" fill="#0d0d0b">Write the posts</text></g></g><g class="t" style="transition-delay:0.59s"><g transform="translate(230 280) rotate(-2.5)"><rect x="-145.0" y="-29" width="290" height="58" rx="18" fill="#d9d4c5" stroke="#0d0d0b" stroke-width="4"/><text text-anchor="middle" y="10" fill="#0d0d0b">Edit the video</text></g></g><g class="t" style="transition-delay:0.81s"><g transform="translate(262 219) rotate(1.5)"><rect x="-122.0" y="-29" width="244" height="58" rx="18" fill="#ff9a73" stroke="#0d0d0b" stroke-width="4"/><text text-anchor="middle" y="10" fill="#0d0d0b">Run the ads</text></g></g><g class="t" style="transition-delay:1.03s"><g transform="translate(242 158) rotate(-2)"><rect x="-151.0" y="-29" width="302" height="58" rx="18" fill="#f2efe6" stroke="#0d0d0b" stroke-width="4"/><text text-anchor="middle" y="10" fill="#0d0d0b">Answer the DMs</text></g></g><g class="t" style="transition-delay:1.25s"><g transform="translate(268 97) rotate(3)"><rect x="-150.0" y="-29" width="300" height="58" rx="18" fill="#ff5b1f" stroke="#0d0d0b" stroke-width="4"/><text text-anchor="middle" y="10" fill="#0d0d0b">Chase the leads</text></g></g><g class="t" style="transition-delay:1.47s"><g transform="translate(238 36) rotate(-3)"><rect x="-159.0" y="-29" width="318" height="58" rx="18" fill="#d9d4c5" stroke="#0d0d0b" stroke-width="4"/><text text-anchor="middle" y="10" fill="#0d0d0b">Reply to support</text></g></g></g></g>
+<rect x="150" y="434" width="200" height="180" rx="54" fill="#f2efe6"/>
+<g id="tired"></g>
+</svg></div>
+</div></section>
 
-<!-- WHY -->
-<section class="sec" id="why">
-  <div class="wrap">
-    <h2 class="rv">Most AI gives everyone <em>the same answer.</em></h2>
-    <div class="vs">
-      <article class="bad rv">
-        <h3>A generic AI chat</h3>
-        <p class="cap">Exciting news! 🎉 Our new product is finally here. We know you’ll love it. Check it out! #launch #new</p>
-        <ul><li><svg class="ck" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17"/></svg>Sounds like every other brand</li><li><svg class="ck" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17"/></svg>No hook</li><li><svg class="ck" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17"/></svg>You rewrite it yourself</li></ul>
-      </article>
-      <article class="good c-writer rv">
-        <h3><svg class="mon " viewBox="0 0 24 21" shape-rendering="crispEdges" aria-hidden="true"><use href="#mon-writer"/></svg>Your Scriptwriter</h3>
-        <p class="cap">You don’t need more hours. You need a team. Here are the 15 AI employees running my business. Comment TEAM and I’ll send you the list.</p>
-        <ul><li><svg class="ck" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Reads your best posts first</li><li><svg class="ck" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Written in your voice</li><li><svg class="ck" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Ready to post</li></ul>
-      </article>
-    </div>
-  </div>
-</section>
+<section class="panel pap" id="s2"><div class="wrap">
+<div>
+<div class="dots" id="dots" aria-hidden="true"><i></i><i></i><i></i></div>
+<div id="q" tabindex="-1"></div>
+</div>
+<div class="desk" id="desk"></div>
+</div></section>
 
-<!-- TEAM -->
-<section class="sec tight" id="team">
-  <div class="wrap">
-    <div class="split rv"><h2>Pick a job. <em>See who does it.</em></h2><p>Every employee has one job and reads your business before it starts.</p></div>
-    <div class="desk rv">
-      <div class="tabs" role="tablist" aria-label="AI employees"><button type="button" role="tab" id="t-research" aria-controls="p-research" aria-selected="true" tabindex="0" class="tab c-research"><svg class="mon " viewBox="0 0 24 21" shape-rendering="crispEdges" aria-hidden="true"><use href="#mon-research"/></svg><span><b>Researcher</b><small>Finds what already works in your niche.</small></span></button><button type="button" role="tab" id="t-writer" aria-controls="p-writer" aria-selected="false" tabindex="-1" class="tab c-writer"><svg class="mon " viewBox="0 0 24 21" shape-rendering="crispEdges" aria-hidden="true"><use href="#mon-writer"/></svg><span><b>Scriptwriter</b><small>Writes hooks and scripts in your voice.</small></span></button><button type="button" role="tab" id="t-editor" aria-controls="p-editor" aria-selected="false" tabindex="-1" class="tab c-editor"><svg class="mon " viewBox="0 0 24 21" shape-rendering="crispEdges" aria-hidden="true"><use href="#mon-editor"/></svg><span><b>Video Editor</b><small>Cuts, captions and posts to 9 platforms.</small></span></button><button type="button" role="tab" id="t-ads" aria-controls="p-ads" aria-selected="false" tabindex="-1" class="tab c-ads"><svg class="mon " viewBox="0 0 24 21" shape-rendering="crispEdges" aria-hidden="true"><use href="#mon-ads"/></svg><span><b>Ads Manager</b><small>Writes, designs and launches your ads.</small></span></button><button type="button" role="tab" id="t-sales" aria-controls="p-sales" aria-selected="false" tabindex="-1" class="tab c-sales"><svg class="mon " viewBox="0 0 24 21" shape-rendering="crispEdges" aria-hidden="true"><use href="#mon-sales"/></svg><span><b>Sales Rep</b><small>Finds and qualifies new leads.</small></span></button><button type="button" role="tab" id="t-setter" aria-controls="p-setter" aria-selected="false" tabindex="-1" class="tab c-setter"><svg class="mon " viewBox="0 0 24 21" shape-rendering="crispEdges" aria-hidden="true"><use href="#mon-setter"/></svg><span><b>DM Setter</b><small>Replies to every DM and books calls.</small></span></button><button type="button" role="tab" id="t-support" aria-controls="p-support" aria-selected="false" tabindex="-1" class="tab c-support"><svg class="mon " viewBox="0 0 24 21" shape-rendering="crispEdges" aria-hidden="true"><use href="#mon-support"/></svg><span><b>Support</b><small>Answers clients and spots upsells.</small></span></button><button type="button" role="tab" id="t-assistant" aria-controls="p-assistant" aria-selected="false" tabindex="-1" class="tab c-assistant"><svg class="mon " viewBox="0 0 24 21" shape-rendering="crispEdges" aria-hidden="true"><use href="#mon-assistant"/></svg><span><b>Assistant</b><small>Sorts your inbox and plans your day.</small></span></button></div>
-      <div class="panels"><div class="panel c-research" role="tabpanel" id="p-research" aria-labelledby="t-research"><p class="ask"><span class="sr">You ask: </span>What’s working in my niche this week?</p><div class="work"><div class="wh"><svg class="mon " viewBox="0 0 24 21" shape-rendering="crispEdges" aria-hidden="true"><use href="#mon-research"/></svg><b>Researcher</b></div><ul class="rows"><li><span>Reel · “3 mistakes” format</span><em class="ok">Broke out</em></li><li><span>Carousel · before and after</span><em class="ok">Broke out</em></li><li><span>Trending audio, talking head</span><em class="no">Fading</em></li></ul></div><p class="out">You start from proof, not a blank page.</p></div><div class="panel c-writer" role="tabpanel" id="p-writer" aria-labelledby="t-writer" hidden><p class="ask"><span class="sr">You ask: </span>Turn the “3 mistakes” idea into a reel.</p><div class="work"><div class="wh"><svg class="mon " viewBox="0 0 24 21" shape-rendering="crispEdges" aria-hidden="true"><use href="#mon-writer"/></svg><b>Scriptwriter</b></div><ul class="rows"><li><span><b>Hook</b> You’re posting daily and nobody’s buying.</span><em class="">3 sec</em></li><li><span><b>Body</b> Three mistakes, one fix for each.</span><em class="">22 sec</em></li><li><span><b>Close</b> Comment TEAM for the checklist.</span><em class="">5 sec</em></li></ul></div><p class="out">You read it, then hit record.</p></div><div class="panel c-editor" role="tabpanel" id="p-editor" aria-labelledby="t-editor" hidden><p class="ask"><span class="sr">You ask: </span>Edit yesterday’s clip and post it.</p><div class="work"><div class="wh"><svg class="mon " viewBox="0 0 24 21" shape-rendering="crispEdges" aria-hidden="true"><use href="#mon-editor"/></svg><b>Video Editor</b></div><ul class="rows"><li><span>Pauses cut</span><em class="ok">Done</em></li><li><span>Captions and music</span><em class="ok">Done</em></li><li><span>Posted to 9 platforms</span><em class="ok">Live</em></li></ul></div><p class="out">Your clip goes out while you work.</p></div><div class="panel c-ads" role="tabpanel" id="p-ads" aria-labelledby="t-ads" hidden><p class="ask"><span class="sr">You ask: </span>Get my new offer live on Meta.</p><div class="work"><div class="wh"><svg class="mon " viewBox="0 0 24 21" shape-rendering="crispEdges" aria-hidden="true"><use href="#mon-ads"/></svg><b>Ads Manager</b></div><ul class="rows"><li><span>Angle A · Stop doing it all</span><em class="ok">Ready</em></li><li><span>Angle B · Customer story</span><em class="ok">Ready</em></li><li><span>Angle C · Before and after</span><em class="ok">Ready</em></li></ul></div><p class="out">Copy, creatives and campaign, on Meta and Google.</p></div><div class="panel c-sales" role="tabpanel" id="p-sales" aria-labelledby="t-sales" hidden><p class="ask"><span class="sr">You ask: </span>Find me clients who need this.</p><div class="work"><div class="wh"><svg class="mon " viewBox="0 0 24 21" shape-rendering="crispEdges" aria-hidden="true"><use href="#mon-sales"/></svg><b>Sales Rep</b></div><ul class="rows"><li><span>Dental clinic · Austin</span><em class="ok">Good fit</em></li><li><span>SEO agency · London</span><em class="ok">Good fit</em></li><li><span>Online store · Miami</span><em class="no">Not a fit</em></li></ul></div><p class="out">The first message is already drafted.</p></div><div class="panel c-setter" role="tabpanel" id="p-setter" aria-labelledby="t-setter" hidden><p class="ask"><span class="sr">You ask: </span>Handle my DMs today.</p><div class="work"><div class="wh"><svg class="mon " viewBox="0 0 24 21" shape-rendering="crispEdges" aria-hidden="true"><use href="#mon-setter"/></svg><b>DM Setter</b></div><div class="chat"><p class="in">Is this for beginners?</p><p class="out">It is! Every step is on video. Want a quick call on Thursday?</p><p class="in">Yes, 5 PM works.</p></div></div><p class="out">Call booked: Thursday, 5 PM.</p></div><div class="panel c-support" role="tabpanel" id="p-support" aria-labelledby="t-support" hidden><p class="ask"><span class="sr">You ask: </span>Cover support tonight.</p><div class="work"><div class="wh"><svg class="mon " viewBox="0 0 24 21" shape-rendering="crispEdges" aria-hidden="true"><use href="#mon-support"/></svg><b>Support</b></div><div class="chat"><p class="in">When does my order arrive?</p><p class="out">It ships first thing tomorrow. Here’s your tracking number.</p></div></div><p class="out">Answered at 11:47 PM. You were asleep.</p></div><div class="panel c-assistant" role="tabpanel" id="p-assistant" aria-labelledby="t-assistant" hidden><p class="ask"><span class="sr">You ask: </span>Sort my morning.</p><div class="work"><div class="wh"><svg class="mon " viewBox="0 0 24 21" shape-rendering="crispEdges" aria-hidden="true"><use href="#mon-assistant"/></svg><b>Assistant</b></div><ul class="rows"><li><span>Inbox sorted</span><em class="ok">Done</em></li><li><span>Replies in drafts</span><em class="">For review</em></li><li><span>Meetings on your calendar</span><em class="ok">Done</em></li></ul></div><p class="out">You wake up to a plan, not a pile.</p></div></div>
-    </div>
-    <p class="more">Plus Finance, a CEO agent and more. New employees join all the time. <span>Example outputs shown.</span></p>
-  </div>
-</section>
+<section class="panel ora" id="s3"><div class="wrap">
+<div class="txt rise">
+<h2>Say it once.</h2>
+<p>Your team drafts the posts, answers the DMs and builds the ads. You check the work, not do it.</p>
+<p class="say">Nothing goes out until you say yes.</p>
+</div>
+<div class="job" id="job">
+<p class="ask">I'm launching a new offer. Write the posts, answer the DMs and get the ads live.</p>
+<div id="rows"></div>
+<div class="yes" id="yes"><span>Approve</span><svg class="hand" viewBox="0 0 38 52" aria-hidden="true"><path d="M3 3v38l10-9 8 17 9-4-8-17h14z" fill="#0d0d0b" stroke="#fff" stroke-width="4" stroke-linejoin="round"/></svg></div>
+</div>
+</div></section>
 
-<!-- HOW -->
-<section class="sec tight" id="how">
-  <div class="wrap">
-    <h2 class="rv">Set up once. <em>Then it runs.</em></h2>
-    <ol class="steps">
-      <li class="rv"><b>Get instant access</b><p>Everything unlocks the moment you join.</p></li>
-      <li class="rv"><b>Plug in your business</b><p>Follow the videos, click by click. No code.</p></li>
-      <li class="rv"><b>Give them real work</b><p>They draft, post and reply. You approve.</p></li>
-    </ol>
-  </div>
-</section>
+<section class="panel ink" id="s4"><div class="wrap">
+<div class="txt rise">
+<h2>It sounds like you.</h2>
+<p>Most AI gives everyone the same answer. Yours reads your offer, your voice and your clients before it writes a word.</p>
+<p class="say">You read it, then hit post.</p>
+</div>
+<div class="posts">
+<div class="post gen"><h3>A generic AI chat</h3><p><s>Exciting news! 🎉 Our new product is finally here. We know you'll love it. #launch #new</s></p></div>
+<div class="post mine"><h3><span id="wr" style="display:contents"></span>Your Scriptwriter</h3><p>You don't need more hours. You need a team. Here are the 15 AI employees running my business. Comment TEAM and I'll send you the list.</p></div>
+</div>
+</div></section>
 
-<!-- REVIEWS -->
-<section class="sec tint" id="reviews">
-  <div class="wrap">
-    <h2 class="rv">What members say <em>after they switch.</em></h2>
-    <div class="qs">
-      <figure class="q big rv"><blockquote>Haitam and Mike's AI automation workflows completely changed how we operate. We saw a <mark>30% jump in qualified leads</mark> and a 25% lift in conversions.</blockquote><figcaption><b>Greg Miller</b>Founder, GrowthPulse</figcaption></figure>
-      <figure class="q  rv"><blockquote>I'm looking at a process that normally eats up four to six hours of manual work. <mark>Now it finishes in minutes.</mark></blockquote><figcaption><b>Elena Novak</b>Head of SEO, BrightPath Digital</figcaption></figure>
-      <figure class="q  rv"><blockquote>That training alone <mark>covered its cost within the first 30 days.</mark> We are simply shipping way more work with a leaner team.</blockquote><figcaption><b>Cole Harrison</b>CEO, VitaCare Health</figcaption></figure>
-      <figure class="q  rv"><blockquote>Most AI courses only give you theory. Team of One gives you <mark>ready-to-deploy agents.</mark></blockquote><figcaption><b>Caleb Mercer</b>Founder, SearchCraft</figcaption></figure>
-      <figure class="q  rv"><blockquote>It has freed up <mark>at least 10 hours of my week,</mark> probably more. I honestly can't get through a workday without using Claude Code for our campaigns.</blockquote><figcaption><b>Tyler Brooks</b>Agency owner &amp; AI consultant</figcaption></figure>
-      <figure class="q  rv"><blockquote>Technical SEO audits dropped from <mark>three full days to 15 minutes.</mark> The processes are clear, actionable, and deliver real results.</blockquote><figcaption><b>Kevin Tran</b>Co-Founder, CommerceLab</figcaption></figure>
-    </div>
-  </div>
-</section>
+<section class="panel pap" id="s5"><div class="wrap">
+<div class="txt rise">
+<h2>Three days. Now 15 minutes.</h2>
+<p>Technical SEO audits at CommerceLab, says co-founder Kevin Tran.</p>
+<p class="say">“It has freed up at least 10 hours of my week.”</p>
+<p class="by">Tyler Brooks, agency owner</p>
+</div>
+<div>
+<div class="audit" role="img" aria-label="An SEO audit went from three days to 15 minutes"><div>Before: 3 days<i class="a"></i></div><div>Now: 15 minutes<i class="b"></i></div></div>
+<div class="qs">
+<blockquote><div><b class="n">+30%</b>qualified leads</div><footer>Greg Miller<br>GrowthPulse</footer></blockquote>
+<blockquote><div><b class="n">30 days</b>to cover its cost</div><footer>Cole Harrison<br>VitaCare Health</footer></blockquote>
+</div>
+<p class="note">800+ members already work with an AI team. These are real results, not typical, and not a promise of yours.</p>
+</div>
+</div></section>
 
-<!-- PRICING -->
-<section class="sec" id="pricing">
-  <div class="wrap">
-    <h2 class="rv">A full team, <em>for about $1 a day.</em></h2>
-    <div class="bars rv" role="img" aria-label="Hiring an editor, ads freelancer, sales rep and assistant costs around $8,200 a month. Your AI team costs $29.99 a month.">
-      <div><span>Hiring an editor, ads freelancer, sales rep and assistant</span><b>$8,200+</b><i class="b1"></i></div>
-      <div><span>Your AI team</span><b>$29.99</b><i class="b2"></i></div>
-      <p class="note">Bars drawn to scale. Hiring figure is our rough monthly estimate for freelancers or part-time hires.</p>
-    </div>
-    <div class="offer">
-      <ul class="get rv"><li><svg class="ck" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><div><b>15+ AI employees</b><span>Content, ads, sales, DMs, support and more.</span></div></li><li><svg class="ck" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><div><b>Your Second Brain + Agent One</b><span>Your offer, voice and clients in one place, so nothing sounds like AI.</span></div></li><li><svg class="ck" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><div><b>Every course</b><span>Start Here, Viral AI Content, AI Ads and Claude Code for Dummies.</span></div></li><li><svg class="ck" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><div><b>New agents, all the time</b><span>Your team keeps growing at no extra cost.</span></div></li><li><svg class="ck" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><div><b>Community and live calls</b><span>Ask questions. Get answers from real people.</span></div></li></ul>
-      <div class="pbox rv">
-        <h3>Team of One</h3>
-        <p class="pr"><b>$29.99</b><span>a month</span></p>
-        <p class="pn">Full access to everything. Cancel anytime.</p>
-        <a class="btn wide" href="https://whop.com/checkout/plan_dOhdkjz7z3sBC" data-checkout data-track="pricing_cta">Hire my AI team<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        <p class="sec2">Secure checkout by Whop. Instant access.</p>
-        <p class="gar"><b>14 days to try it.</b> Not for you? Full refund, no questions asked.</p>
-        <p class="agree">Renews monthly until you cancel. By joining you agree to the <a href="/terms" target="_blank">Terms</a> and <a href="/privacy" target="_blank">Privacy Policy</a>.</p>
-      </div>
-    </div>
-  </div>
-</section>
+<section class="panel ora" id="s6"><div class="wrap">
+<div class="txt rise">
+<h2>A full team. About $1 a day.</h2>
+<p>An editor, an ads freelancer, a sales rep and an assistant would cost around $8,200 a month, by our rough estimate.</p>
+<p class="say">Try yours for 14 days. Not for you? Full refund, no questions asked.</p>
+</div>
+<div>
+<div class="till"><div class="mouth"></div><div class="roll"><div class="rec">
+<ul><li>15+ AI employees<span>Included</span></li><li>Second Brain + Agent One<span>Included</span></li><li>Every course<span>Included</span></li><li>New agents, all the time<span>Included</span></li><li>Community and live calls<span>Included</span></li></ul>
+<div class="tot"><span>Total</span><span><b>$29.99</b> <small>a month</small></span></div>
+</div></div>
+<div class="buy"><a class="btn " href="https://whop.com/checkout/plan_dOhdkjz7z3sBC" data-buy="price">Hire my AI team</a><p>Renews monthly until you cancel. Cancel anytime.<br>By joining you agree to the <a href="/terms" target="_blank">Terms</a> and <a href="/privacy" target="_blank">Privacy Policy</a>.</p></div>
+</div>
+</div>
+</div></section>
 
-<!-- WHO -->
-<section class="sec tight" id="who">
-  <div class="wrap two">
-    <h2 class="rv">Whatever you do, <em>do more of it.</em></h2>
-    <dl class="who rv"><div><dt>Business owners</dt><dd>Grow without doing every task yourself.</dd></div><div><dt>Content creators</dt><dd>From idea to posted, without the busywork.</dd></div><div><dt>Coaches and consultants</dt><dd>More content, more calls, same hours.</dd></div><div><dt>Agencies</dt><dd>Deliver more for clients with the same team.</dd></div><div><dt>Freelancers</dt><dd>Offer more services, spend less time on repeat work.</dd></div><div><dt>E-commerce</dt><dd>Ads, content and support that never sleep.</dd></div></dl>
-  </div>
-</section>
+<section class="panel pap" id="s7"><div class="wrap faq">
+<div class="txt rise"><h2>Before you hire.</h2><p>Something else? <a href="mailto:hello@teamofone.club">Write to us</a>. A human answers the same day.</p></div>
+<div><details name="faq"><summary>Do I need coding experience?</summary><p>No. Every step is click by click, on video. If you can send an email, you can set up your team.</p></details><details name="faq"><summary>What exactly do I get?</summary><p>15+ AI employees, your Second Brain, every course, new agents as they come out, the community and live calls.</p></details><details name="faq"><summary>Do I need a Claude subscription?</summary><p>Yes, you need a Claude account. Some workflows need a paid Claude plan. We show you which one in the Start Here course.</p></details><details name="faq"><summary>Is this just a collection of prompts?</summary><p>No. Each employee has one job, reads your business first and does the work every day.</p></details><details name="faq"><summary>Will it sound like me?</summary><p>Yes. Every employee reads your offer, your voice and your clients before it writes a word.</p></details><details name="faq"><summary>Is $29.99 a monthly payment?</summary><p>Yes. $29.99 a month, about $1 a day. Cancel anytime.</p></details><details name="faq"><summary>Is there a money-back guarantee?</summary><p>Yes. 14 days to try it. Not for you? Full refund, no questions asked.</p></details><details name="faq"><summary>Is my data safe?</summary><p>Everything runs in your own Claude account. We never see your files or your customers.</p></details></div>
+</div></section>
 
-<!-- FAQ -->
-<section class="sec tight" id="faq">
-  <div class="wrap two">
-    <div class="rv"><h2>Good <em>questions.</em></h2><p class="ask2">Still unsure? <a href="mailto:hello@teamofone.club">Write to us</a>. A human answers the same day.</p></div>
-    <div class="fq rv"><details name="faq"><summary>Do I need coding experience?<span class="pm" aria-hidden="true"></span></summary><p>No. Every step is click by click, on video. If you can send an email, you can set up your team.</p></details><details name="faq"><summary>What exactly do I get?<span class="pm" aria-hidden="true"></span></summary><p>15+ AI employees, your Second Brain, every course, new agents as they come out, the community and live calls.</p></details><details name="faq"><summary>Do I need a Claude subscription?<span class="pm" aria-hidden="true"></span></summary><p>Yes, you need a Claude account. Some workflows need a paid Claude plan. We show you which one in the Start Here course.</p></details><details name="faq"><summary>Is this just a collection of prompts?<span class="pm" aria-hidden="true"></span></summary><p>No. Each employee has one job, reads your business first and does the work every day.</p></details><details name="faq"><summary>Will it sound like me?<span class="pm" aria-hidden="true"></span></summary><p>Yes. Every employee reads your offer, your voice and your clients before it writes a word.</p></details><details name="faq"><summary>Is $29.99 a monthly payment?<span class="pm" aria-hidden="true"></span></summary><p>Yes. $29.99 a month, about $1 a day. Cancel anytime.</p></details><details name="faq"><summary>Is there a money-back guarantee?<span class="pm" aria-hidden="true"></span></summary><p>Yes. 14 days to try it. Not for you? Full refund, no questions asked.</p></details><details name="faq"><summary>Is my data safe?<span class="pm" aria-hidden="true"></span></summary><p>Everything runs in your own Claude account. We never see your files or your customers.</p></details></div>
-  </div>
-</section>
-
-<!-- FINAL -->
-<section class="fin">
-  <div class="wrap">
-    <div class="finp">
-      <h2>You already have the ideas. <em>Now give them a team.</em></h2>
-      <a class="btn " href="https://whop.com/checkout/plan_dOhdkjz7z3sBC" data-checkout data-track="final_cta">Hire my AI team<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      <p>$29.99 a month. Cancel anytime. 14-day money-back guarantee.</p>
-      <div class="crew"><svg class="mon " viewBox="0 0 24 21" shape-rendering="crispEdges" aria-hidden="true"><use href="#mon-research"/></svg><svg class="mon " viewBox="0 0 24 21" shape-rendering="crispEdges" aria-hidden="true"><use href="#mon-writer"/></svg><svg class="mon " viewBox="0 0 24 21" shape-rendering="crispEdges" aria-hidden="true"><use href="#mon-editor"/></svg><svg class="mon " viewBox="0 0 24 21" shape-rendering="crispEdges" aria-hidden="true"><use href="#mon-ads"/></svg><svg class="mon " viewBox="0 0 24 21" shape-rendering="crispEdges" aria-hidden="true"><use href="#mon-sales"/></svg><svg class="mon " viewBox="0 0 24 21" shape-rendering="crispEdges" aria-hidden="true"><use href="#mon-setter"/></svg><svg class="mon " viewBox="0 0 24 21" shape-rendering="crispEdges" aria-hidden="true"><use href="#mon-support"/></svg><svg class="mon " viewBox="0 0 24 21" shape-rendering="crispEdges" aria-hidden="true"><use href="#mon-assistant"/></svg></div>
-    </div>
-  </div>
+<section class="panel ora end" id="s8">
+<div class="big txt rise"><h2>You have the ideas. Now hire the team.</h2><p>$29.99 a month. Cancel anytime. 14-day money-back guarantee.</p><div><a class="btn " href="https://whop.com/checkout/plan_dOhdkjz7z3sBC" data-buy="final">Hire my AI team</a></div></div>
+<div style="width:100%"><div class="peek" id="peek" aria-hidden="true"></div>
+<div class="foot"><nav aria-label="Footer"><a href="/terms">Terms</a><a href="/privacy">Privacy</a><a href="mailto:hello@teamofone.club">Contact</a></nav><span>Example outputs shown. Created independently for use with Claude. Not affiliated with or endorsed by Anthropic.</span></div></div>
 </section>
 </main>
 
-<a class="mbar" href="https://whop.com/checkout/plan_dOhdkjz7z3sBC" data-checkout data-track="mobile_bar"><span>Hire my AI team</span><b>$29.99/mo</b></a>
-<footer class="foot"><div class="wrap ft">
-  <a class="logo" href="#top"><svg class="mark" viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><rect width="8" height="8" rx="1.6" fill="#ff5b1f" shape-rendering="auto"/><path fill="#fff" d="M3 2h2v1h1v2H5v1H3V5H2V3h1z"/><path fill="#16110e" d="M4 3h1v2H3V4h1z"/></svg>team of one</a>
-  <p>Independently created for use with Claude. Not affiliated with or endorsed by Anthropic.</p>
-  <nav aria-label="Footer"><a href="/terms">Terms</a><a href="/privacy">Privacy</a><a href="mailto:hello@teamofone.club">Contact</a></nav>
-</div></footer>
+<div id="pill"><a class="btn o" href="https://whop.com/checkout/plan_dOhdkjz7z3sBC" data-buy="bar">Hire my AI team <span>$29.99/mo</span></a><button id="nx" type="button" aria-label="Next section"><svg viewBox="0 0 40 40" fill="none" stroke="#0d0d0b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12v16m-7-7 7 7 7-7"/></svg></button></div>
 
-<div class="co" data-co role="dialog" aria-modal="true" aria-labelledby="co-t" hidden>
-  <div class="co-box">
-    <div class="co-h">
-      <div class="co-ti"><svg class="mon co-m" viewBox="0 0 24 21" shape-rendering="crispEdges" aria-hidden="true"><use href="#mon-setter"/></svg><div><b id="co-t">Hire your AI team</b><small>$29.99/month · Cancel anytime · 14-day money-back</small></div></div>
-      <button class="co-x" type="button" data-co-close aria-label="Close checkout">×</button>
-    </div>
-    <div class="co-b">
-      <div class="co-load" data-co-load><span class="spin" aria-hidden="true"></span>Loading secure checkout</div>
-      <div id="whop-checkout"></div>
-      <div class="co-fb" data-co-fb hidden><p>The checkout couldn't load here. You can finish on Whop's secure page.</p><a class="btn wide" href="https://whop.com/checkout/plan_dOhdkjz7z3sBC" data-track="checkout_fallback">Open secure checkout ↗</a></div>
-    </div>
-    <p class="co-f">Trouble paying here? <a href="https://whop.com/checkout/plan_dOhdkjz7z3sBC" target="_blank" rel="noopener" data-track="checkout_hosted">Pay on Whop's page</a>.<br>🔒 Secure payment by Whop · Instant access after paying<br>$29.99 a month until you cancel. By paying you agree to the <a href="/terms" target="_blank">Terms</a> and <a href="/privacy" target="_blank">Privacy Policy</a>.</p>
-  </div>
-</div>
+<div class="co" id="co" role="dialog" aria-modal="true" aria-labelledby="cot" hidden><div class="cb">
+<div class="ch"><span id="cof" style="display:contents"></span><div><b id="cot">Hire your AI team</b><small>$29.99 a month. Cancel anytime.</small></div><button class="cx" type="button" data-close aria-label="Close checkout">×</button></div>
+<div class="cc"><p class="cl" id="col">Loading secure checkout…</p><div id="whop-checkout"></div><div class="cf" id="cofb" hidden><p>The checkout couldn't load here. You can finish on Whop's secure page.</p><a class="btn o" href="https://whop.com/checkout/plan_dOhdkjz7z3sBC" target="_blank" rel="noopener">Open secure checkout</a></div></div>
+<p class="ct">Trouble paying here? <a href="https://whop.com/checkout/plan_dOhdkjz7z3sBC" target="_blank" rel="noopener">Pay on Whop's page</a>.<br>Secure payment by Whop. $29.99 a month until you cancel. By paying you agree to the <a href="/terms" target="_blank">Terms</a> and <a href="/privacy" target="_blank">Privacy Policy</a>.</p>
+</div></div>
 
-<div class="co done" data-co-done role="dialog" aria-modal="true" aria-labelledby="done-t" hidden>
-  <div class="co-box sm">
-    <div class="finm" aria-hidden="true"><svg class="mon fm" viewBox="0 0 24 21" shape-rendering="crispEdges" aria-hidden="true"><use href="#mon-research"/></svg><svg class="mon fm" viewBox="0 0 24 21" shape-rendering="crispEdges" aria-hidden="true"><use href="#mon-writer"/></svg><svg class="mon fm" viewBox="0 0 24 21" shape-rendering="crispEdges" aria-hidden="true"><use href="#mon-editor"/></svg><svg class="mon fm" viewBox="0 0 24 21" shape-rendering="crispEdges" aria-hidden="true"><use href="#mon-ads"/></svg><svg class="mon fm" viewBox="0 0 24 21" shape-rendering="crispEdges" aria-hidden="true"><use href="#mon-setter"/></svg></div>
-    <h3 id="done-t">You're in. <em>Welcome to the team.</em></h3>
-    <p>Check your email for your access link from Whop. Then start with <b>Start Here</b>.</p>
-    <button class="btn wide" type="button" data-co-close>Got it</button>
-  </div>
-</div>
+<div class="co done" id="done" role="dialog" aria-modal="true" aria-labelledby="dt" hidden><div class="cb"><div id="dbadge" aria-hidden="true"></div><h3 id="dt">Your team starts today.</h3><p>Check your email for your access link from Whop. Then open the Start Here course.</p><button class="btn" type="button" data-close>Got it</button></div></div>
+
+<script>
+{
+
+const $=i=>document.getElementById(i),all=(s,r=document)=>[...r.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const track=(name,data)=>{try{window.va("event",{name:"v2_"+name,data})}catch(e){}};
+const PAPER="#f2efe6",INK="#0d0d0b",OR="#ff5b1f",SAND="#d9d4c5",PEACH="#ff9a73";
+
+/* characters: each head is the thing it works with */
+const eyes=(a,b,y)=>[a,b].map(x=>`<g class="eye"><circle cx="${x}" cy="${y}" r="17" fill="#fff" stroke="${INK}" stroke-width="5"/><g class="pu"><circle cx="${x}" cy="${y}" r="8" fill="${INK}"/></g></g>`).join("");
+const S=`stroke="${INK}" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"`;
+const crew={
+researcher:{t:"Researcher",ask:"What's working in my niche this week?",bg:PEACH,s:`<path d="m136 130 34 36" stroke="${INK}" stroke-width="24" stroke-linecap="round"/><circle cx="92" cy="88" r="60" fill="${PAPER}" ${S}/>${eyes(70,114,82)}<path d="M80 114q12 9 24 0" fill="none" ${S}/>`},
+writer:{t:"Scriptwriter",ask:"Turn my best idea into a reel.",bg:SAND,s:`<path d="M58 84 100 22l42 62v82H58z" fill="${OR}" ${S}/><path d="M58 84 100 22l42 62-14 10-14-10-14 10-14-10-14 10z" fill="${PAPER}" ${S}/><path d="m88 40 12-18 12 18z" fill="${INK}"/>${eyes(80,120,120)}<path d="M92 148h16" ${S}/>`},
+editor:{t:"Video Editor",ask:"Edit yesterday's clip and post it.",bg:OR,s:`<rect x="34" y="76" width="132" height="88" rx="14" fill="${PAPER}" ${S}/><g transform="rotate(-11 36 70)"><rect x="34" y="40" width="132" height="30" rx="7" fill="${INK}" ${S}/><path d="m54 68 14-26M88 68l14-26M122 68l14-26" stroke="${PAPER}" stroke-width="11"/></g>${eyes(78,122,112)}<path d="M86 142q14 10 28 0" fill="none" ${S}/>`},
+ads:{t:"Ads Manager",ask:"Get my new offer live on Meta.",bg:PEACH,s:`<g ${S} fill="${PAPER}"><rect x="32" y="98" width="44" height="66" rx="8"/><rect x="78" y="70" width="44" height="94" rx="8"/><rect x="124" y="34" width="44" height="130" rx="8" fill="${OR}"/></g>${eyes(100,146,96)}<path d="M112 134q12 8 24-2" fill="none" ${S}/>`},
+sales:{t:"Sales Rep",ask:"Find me clients who need this.",bg:SAND,s:`<path d="M72 62V46a12 12 0 0 1 12-12h32a12 12 0 0 1 12 12v16" fill="none" stroke="${INK}" stroke-width="9"/><rect x="28" y="60" width="144" height="102" rx="18" fill="${OR}" ${S}/>${eyes(78,122,100)}<path d="M80 130q20 18 40 0z" fill="${PAPER}" ${S}/>`},
+dm:{t:"DM Setter",ask:"Handle my DMs today.",bg:INK,s:`<path d="M62 38h76a30 30 0 0 1 30 30v42a30 30 0 0 1-30 30h-34l-32 28v-28H62a30 30 0 0 1-30-30V68a30 30 0 0 1 30-30z" fill="${OR}"/>${eyes(78,122,80)}<path d="M84 110q16 18 32 0z" fill="${INK}" ${S}/>`},
+support:{t:"Support",ask:"Cover support tonight.",bg:OR,s:`<circle cx="100" cy="102" r="54" fill="${PAPER}" ${S}/><path d="M40 104a60 60 0 0 1 120 0" fill="none" stroke="${INK}" stroke-width="12"/><rect x="26" y="88" width="26" height="46" rx="11" fill="${INK}"/><rect x="148" y="88" width="26" height="46" rx="11" fill="${INK}"/><path d="M161 132q0 32-42 32" fill="none" stroke="${INK}" stroke-width="7" stroke-linecap="round"/><circle cx="116" cy="164" r="8" fill="${INK}"/>${eyes(80,120,98)}<path d="M88 128q12 10 24 0" fill="none" ${S}/>`},
+assistant:{t:"Assistant",ask:"Sort my inbox and plan my morning.",bg:SAND,s:`<rect x="34" y="42" width="132" height="122" rx="18" fill="${PAPER}" ${S}/><path d="M34 76V60a18 18 0 0 1 18-18h96a18 18 0 0 1 18 18v16z" fill="${OR}" ${S}/><path d="M70 30v24M130 30v24" stroke="${INK}" stroke-width="10" stroke-linecap="round"/>${eyes(78,122,108)}<path d="M86 138q14 10 28 0" fill="none" ${S}/>`}};
+const K=Object.keys(crew);
+const face=(k,bg=true)=>`<svg viewBox="${bg?"0 0 200 188":"22 14 156 150"}" aria-hidden="true">${bg?`<rect width="200" height="200" fill="${crew[k].bg}"/>`:""}${crew[k].s}</svg>`;
+const day=new Date().toLocaleDateString("en-GB",{day:"numeric",month:"short"});
+const badge=(k,stamp="Ready",who="you",i=0)=>`<div class="badge" style="--i:${i}"><div class="slot"></div><div class="face">${face(k)}</div><div class="bn">${crew[k].t}</div><div class="bm"><div>Works for ${esc(who)}<br>Starts ${day}</div><div class="bar"></div></div><div class="stamp">${stamp}</div></div>`;
+
+/* builder: what you do, who you need, your name on the badges */
+const biz=[["Creator",["researcher","writer","editor"]],["Coach or consultant",["writer","dm","assistant"]],["Agency",["ads","sales","assistant"]],["Freelancer",["sales","writer","assistant"]],["Online store",["ads","support","editor"]],["Local business",["ads","dm","support"]]];
+let adv,st={i:0,b:-1,own:"",k:["writer","dm","ads"],name:""};
+try{const d=JSON.parse(localStorage.getItem("too-team"));if(d&&Array.isArray(d.k)&&d.i>=0&&d.i<4)st={...st,...d,k:d.k.filter(k=>crew[k]),own:String(d.own||""),name:String(d.name||"")}}catch(e){}
+const save=()=>{try{localStorage.setItem("too-team",JSON.stringify(st))}catch(e){}};
+const team=()=>K.filter(k=>st.k.includes(k)),who=()=>st.name.trim();
+const plan=()=>[`My AI team${who()?" for "+who():""}`,"","// first","- Fill in my Second Brain: offer, voice, clients","","// then ask",...team().map(k=>`- ${crew[k].t}: "${crew[k].ask}"`),"","// always","- I check the work before it goes out"].join("\n");
+let shown=[];
+function desk(){const t=team(),old=st.i===3?[]:shown;shown=t;$("desk").innerHTML=`<div class="team t${t.length}${st.i===3?" ready":""}">${t.map((k,i)=>badge(k,"Ready",who()||"you",i)).join("")}</div>`;
+t.forEach((k,i)=>{if(old.includes(k))$("desk").firstChild.children[i].style.animation="none"});
+if(st.i===3){const e=$("desk").firstChild;e.classList.remove("ready");requestAnimationFrame(()=>requestAnimationFrame(()=>e.classList.add("ready")))}look()}
+const nav=(l,back=true)=>`<p class="err" id="err" role="alert"></p><div class="go">${back?'<button type="button" class="btn g" data-go="-1">Back</button>':""}<button type="button" class="btn" data-go="1">${l}</button></div>`;
+function paint(focus){
+const i=st.i;let h;
+if(i===0)h=`<h2 style="font-size:clamp(38px,4.6vw,64px)">Who do you need first?</h2><p>Three taps and you'll meet your team. What do you do?</p><div class="opts two">${biz.map((b,n)=>`<button type="button" class="opt" data-b="${n}" aria-pressed="${st.b===n}">${b[0]}</button>`).join("")}</div><input class="own" id="own" data-x="own" value="${esc(st.own)}" placeholder="Something else? Type it" aria-label="Something else" maxlength="40" autocomplete="off">${nav("Next",false)}`;
+if(i===1)h=`<h3>Who takes work off your plate?</h3><p>We picked three to start. Tap to change them.</p><div class="hire">${K.map(k=>`<button type="button" class="mug" data-k="${k}" aria-pressed="${st.k.includes(k)}">${face(k)}${crew[k].t}</button>`).join("")}</div>${nav("Next")}`;
+if(i===2)h=`<h3>Who do they work for?</h3><p>Your name or your business. It goes on their badges.</p><input class="own" id="own" data-x="name" value="${esc(st.name)}" placeholder="Your name or business" aria-label="Your name or business" maxlength="28" autocomplete="off" style="margin-top:0">${nav("Meet my team")}`;
+if(i===3)h=`<h3>${who()?esc(who())+", your":"Your"} team is ready.</h3><p>Here's what to ask them first. Your plan includes all 15+ AI employees, not just these.</p><div class="go" style="margin-top:0"><a class="btn o" href="https://whop.com/checkout/plan_dOhdkjz7z3sBC" data-buy="builder">Hire this team</a><button type="button" class="btn g" id="copy">Copy my plan</button></div><p class="note">$29.99 a month. 14-day money-back guarantee. <button type="button" id="again" style="border:0;background:none;padding:10px 4px;text-decoration:underline;cursor:pointer">Start over</button></p><pre id="out">${esc(plan()).replace(/^\/\/.*$/gm,"<b>$&</b>")}</pre>`;
+$("q").innerHTML=`<div class="q">${h}</div>`;
+all("#dots i").forEach((d,n)=>d.classList.toggle("d",n<i));
+$("desk").classList.toggle("hired",i===3);desk();
+if(focus){$("q").focus({preventScroll:true});lay();go(2)}
+save();if(i===3&&focus)track("team_built",{size:st.k.length});
+}
+const step=d=>{st.i=Math.max(0,Math.min(3,st.i+d));paint(true)};
+$("q").addEventListener("click",async e=>{
+const b=e.target.closest("button");if(!b)return;
+if(b.dataset.b){st.b=+b.dataset.b;st.k=[...biz[st.b][1]];st.own="";$("own").value="";all(".opt").forEach(m=>m.setAttribute("aria-pressed",m===b));desk();save();clearTimeout(adv);adv=setTimeout(()=>{if(st.i===0)step(1)},550)}
+else if(b.dataset.k){const n=st.k.indexOf(b.dataset.k);n<0?st.k.push(b.dataset.k):st.k.splice(n,1);b.setAttribute("aria-pressed",n<0);$("err").textContent="";desk();save()}
+else if(b.dataset.go){clearTimeout(adv);const d=+b.dataset.go;
+if(d>0&&st.i===0&&st.b<0&&!st.own.trim()){$("err").textContent="Pick one, or type your own.";return}
+if(d>0&&st.i===1&&!st.k.length){$("err").textContent="Pick at least one.";return}
+step(d)}
+else if(b.id==="again"){st={i:0,b:-1,own:"",k:["writer","dm","ads"],name:st.name};paint(true)}
+else if(b.id==="copy"){
+try{await navigator.clipboard.writeText(plan());b.textContent="Copied"}
+catch(x){const r=document.createRange();r.selectNodeContents($("out"));const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent="Selected. Now copy it"}
+setTimeout(()=>{if(b.isConnected)b.textContent="Copy my plan"},2600)}
+});
+$("q").addEventListener("input",e=>{const x=e.target.dataset.x;if(!x)return;clearTimeout(adv);st[x]=e.target.value;
+if(x==="own"&&st.own.trim()){st.b=-1;all(".opt").forEach(m=>m.setAttribute("aria-pressed",false))}
+if(x==="name")all("#desk .bm>div:first-child").forEach(d=>d.innerHTML=`Works for ${esc(who()||"you")}<br>Starts ${day}`);
+$("err").textContent="";save()});
+$("q").addEventListener("keydown",e=>{if(e.key==="Enter"&&e.target.id==="own"){e.preventDefault();e.target.blur();all("[data-go='1']",$("q"))[0]?.click()}});
+
+/* static pictures */
+let hk=1;
+$("hang").innerHTML=`<div class="flip">${badge(K[hk])}</div>`;
+$("tired").innerHTML=`${[212,288].map(x=>`<circle cx="${x}" cy="500" r="26" fill="#fff" stroke="${INK}" stroke-width="7"/><circle cx="${x}" cy="508" r="11" fill="${INK}"/><path d="M${x-26} 502a26 26 0 0 1 52 0z" fill="${OR}" stroke="${INK}" stroke-width="7" stroke-linejoin="round"/>`).join("")}<path d="M228 552q22-14 44 0" fill="none" stroke="${INK}" stroke-width="7" stroke-linecap="round"/>`;
+$("rows").innerHTML=[["writer","3 posts written"],["dm","12 replies drafted"],["ads","Campaign ready"]].map(([k,x],i)=>`<div class="row" style="--i:${i}">${face(k)}<div><b>${crew[k].t}</b><span>${x}</span></div></div>`).join("");
+$("wr").innerHTML=face("writer");$("cof").innerHTML=face("support",false).replace("<svg","<svg class=f");$("dbadge").innerHTML=badge("writer","Hired");
+$("peek").innerHTML=["researcher","editor","support","assistant"].map(k=>face(k,false)).join("");
+
+/* eyes follow the pointer, or wander */
+let lx=innerWidth/2,ly=innerHeight/2,last=0;
+function look(){all(".pu").forEach(p=>{const r=p.ownerSVGElement.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight||!r.width)return;const a=Math.atan2(ly-r.top-r.height/2,lx-r.left-r.width/2);p.style.transform=`translate(${Math.cos(a)*7}px,${Math.sin(a)*7}px)`})}
+addEventListener("pointermove",e=>{lx=e.clientX;ly=e.clientY;const n=performance.now();if(n-last>50){last=n;look()}},{passive:true});
+setInterval(()=>{if(performance.now()-last>2200){lx=Math.random()*innerWidth;ly=Math.random()*innerHeight;look()}},1700);
+
+/* lanyard: swings, drags, and turns over to show the next employee */
+const hang=$("hang"),flip=hang.firstChild,[sa,sb,clip]=$("strap").children;
+let W,H,ax,L,bw,x=0,y=0,vx=0,vy=0,rot=0,vr=0,drag=null,seen=true,turn=0;
+function size(){const r=$("s0");W=r.clientWidth;H=r.clientHeight;const wide=W>=900;
+bw=wide?Math.min(W*.23,H*.4,320):0;ax=wide?W*.79:W*.5;L=wide?H*.13:Math.max(58,H*.08);if(!wide)bw=Math.max(80,Math.min(W*.6,300,(r.querySelector(".in").offsetTop-L-12)/1.55));flip.firstChild.style.setProperty("--w",bw+"px")}
+function next(){turn=performance.now();flip.classList.add("half");setTimeout(()=>{hk=(hk+1)%K.length;flip.innerHTML=badge(K[hk]);flip.firstChild.style.setProperty("--w",bw+"px");flip.classList.remove("half");look()},290)}
+setInterval(()=>{if(seen&&!drag&&!document.hidden&&performance.now()-turn>2600)next()},3000);
+size();y=-H*.95;x=-W*.12;
+hang.addEventListener("pointerdown",e=>{drag={px:e.clientX,py:e.clientY,x,y};hang.setPointerCapture(e.pointerId)});
+hang.addEventListener("pointermove",e=>{if(!drag)return;const nx=drag.x+e.clientX-drag.px,ny=drag.y+(e.clientY-drag.py)*.8;vx=(nx-x)*.5;vy=(ny-y)*.5;x=nx;y=ny});
+const drop=()=>{if(!drag)return;if(Math.hypot(vx,vy)<1&&Math.abs(x-drag.x)<4){vx=(Math.random()<.5?-1:1)*14;vy=-6;next()}drag=null};
+hang.addEventListener("pointerup",drop);hang.addEventListener("pointercancel",()=>drag=null);
+function tick(){
+if(seen){
+if(!drag){vx+=-x*.022;vy+=-y*.05;vx*=.972;vy*=.9;x+=vx;y+=vy}
+const want=-x*.075+(drag?-vx*.6:0);vr+=(want-rot)*.09;vr*=.86;rot+=vr;
+const cx=ax+x,cy=L+y,ty=Math.max(-26,Math.min(26,vx*1.5));
+hang.style.transform=`translate(${cx-bw/2}px,${cy}px) perspective(900px) rotateZ(${rot}deg) rotateY(${ty}deg)`;
+hang.style.transformOrigin="50% 0";
+const s=bw*.05,g=bw*.13,m=cy*.5-6,b=x*.35-vx*1.2;
+[[sa,-g],[sb,g]].forEach(([p,o])=>p.setAttribute("d",`M${ax+o-s} -20Q${ax+o*.6-s+b} ${m} ${cx-s} ${cy-4}L${cx+s} ${cy-4}Q${ax+o*.6+s+b} ${m} ${ax+o+s} -20Z`));
+clip.setAttribute("transform",`translate(${cx-13} ${cy-12})`)}
+requestAnimationFrame(tick)}
+tick();
+
+/* panels: tall ones scroll to their end before the next one covers them */
+const P=all(".panel");let tops=[],cur=0;
+function lay(){let t=0;const vh=innerHeight;tops=P.map(p=>{const h=p.offsetHeight,o=t;p.style.top=Math.min(0,vh-h)+"px";t+=h;return o});scroll()}
+function go(n){scrollTo({top:tops[n],behavior:"smooth"})}
+function scroll(){const y0=scrollY+innerHeight*.5;cur=0;tops.forEach((t,i)=>{if(y0>=t)cur=i});seen=scrollY<innerHeight*1.1;
+$("pill").classList.toggle("v",[1,3,4,5].includes(cur))}
+addEventListener("scroll",scroll,{passive:true});
+$("nx").addEventListener("click",()=>go(cur+1));
+$("start").addEventListener("click",e=>{e.preventDefault();track("cta_click",{where:"hero"});go(2)});
+all(".logo")[0].addEventListener("click",e=>{e.preventDefault();go(0)});
+
+/* the approval scene plays once */
+let ap=false;
+function approve(){if(ap)return;ap=true;const y=$("yes");setTimeout(()=>y.lastElementChild.classList.add("in"),1500);setTimeout(()=>{y.classList.add("ok");y.firstElementChild.textContent="Approved. It's live"},2500)}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add("on")}),{threshold:.2});
+P.forEach(p=>io.observe(p));new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){o.disconnect();approve()}}),{rootMargin:"0px 0px -84px"}).observe($("yes"));
+
+/* checkout: Whop inside the page, with its hosted page as a fallback */
+const co=$("co"),dn=$("done");let cs="idle",ctm,back;
+const fail=w=>{if(cs==="ready")return;cs="failed";$("col").hidden=true;$("cofb").hidden=false;track("checkout_embed_fallback",{why:w})};
+const src=()=>{const q=new URLSearchParams(location.search),a={source:"teamofone.club-v2"};["Source","Medium","Campaign","Term","Content"].forEach(k=>{const v=q.get("utm_"+k.toLowerCase());if(v)a["utm"+k]=v});return a};
+function mount(){try{
+window.WhopElements({locale:"en",appearance:{theme:{appearance:"light",accentColor:"orange"},variables:{"--radius":"16px"}}}).checkout.create({plan:"plan_dOhdkjz7z3sBC",returnUrl:location.origin+location.pathname+"?checkout=return",attribution:src(),
+onLoadingChange:l=>{if(!l&&cs!=="failed"){cs="ready";clearTimeout(ctm);$("col").hidden=true}},onComplete:p=>track("purchase",{result:p&&p.result})}).create("checkout").mount("#whop-checkout")}catch(e){fail("error")}}
+const show=d=>{back=document.activeElement;d.hidden=false;document.documentElement.classList.add("lock");requestAnimationFrame(()=>requestAnimationFrame(()=>d.classList.add("open")));all("[data-close]",d)[0].focus()};
+const hide=d=>{d.classList.remove("open");document.documentElement.classList.remove("lock");setTimeout(()=>d.hidden=true,300);back?.focus?.({preventScroll:true})};
+function open(){show(co);if(cs!=="idle")return;cs="loading";ctm=setTimeout(()=>fail("timeout"),12000);
+const s=document.createElement("script");s.src="https://cdn.whop.com/elements/amber/elements.js";s.async=true;s.setAttribute("data-whop-elements","");s.onload=()=>typeof window.WhopElements==="function"?mount():fail("no-sdk");s.onerror=()=>fail("script");document.head.append(s)}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-buy]");
+if(b){track("checkout_click",{where:b.dataset.buy});if(e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();open();return}
+[co,dn].forEach(d=>{if(!d.hidden&&(e.target===d||e.target.closest("[data-close]")&&d.contains(e.target)))hide(d)})});
+addEventListener("keydown",e=>{const d=!co.hidden?co:!dn.hidden?dn:0;if(!d)return;if(e.key==="Escape")hide(d);
+if(e.key==="Tab"){const f=all("a[href],button,iframe",d).filter(n=>n.offsetParent),a=document.activeElement;if(e.shiftKey&&a===f[0]){e.preventDefault();f.at(-1).focus()}else if(!e.shiftKey&&a===f.at(-1)){e.preventDefault();f[0].focus()}}});
+{const q=new URLSearchParams(location.search);if(q.get("checkout")==="return"){history.replaceState(null,"",location.pathname);const ok=q.get("status")==="succeeded";track("purchase_return",{status:q.get("status")||"unknown"});ok?show(dn):open()}}
+
+paint();lay();
+const ro=new ResizeObserver(()=>{size();lay()});P.forEach(p=>ro.observe(p));
+addEventListener("resize",()=>{size();lay()});
+document.fonts?.ready.then(()=>{size();lay()});
+}
+</script>
 </body>
 </html>
